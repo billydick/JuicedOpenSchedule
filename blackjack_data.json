@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T03:07:37Z",
+  "generated_at": "2026-11-27T18:36:03Z",
   "meta": {
     "total_hands": 525,
     "total_players": 35,
@@ -16,11 +16,11 @@
   },
   "competition_meta": {
     "daily": {
-      "label": "Nov 11 2026",
+      "label": "Nov 27 2026",
       "sub": "Today's Competition"
     },
     "weekly": {
-      "label": "Week of Nov 09",
+      "label": "Week of Nov 23",
       "sub": "Weekly Competition"
     },
     "monthly": {
@@ -38,8 +38,8 @@
         "u": "flippy00",
         "chips": 398680,
         "net": 67533,
-        "hands": 1,
-        "ach": 3
+        "hands": 0,
+        "ach": 2
       },
       {
         "u": "motionless",
@@ -59,13 +59,6 @@
         "u": "mrdrwaddles",
         "chips": 106480,
         "net": -5721,
-        "hands": 0,
-        "ach": 1
-      },
-      {
-        "u": "aquadays",
-        "chips": 103101,
-        "net": 54901,
         "hands": 0,
         "ach": 1
       },
@@ -168,30 +161,9 @@
         "ach": 0
       },
       {
-        "u": "watchmespazout",
-        "chips": 15100,
-        "net": -16300,
-        "hands": 0,
-        "ach": 0
-      },
-      {
         "u": "grumpymitch1",
         "chips": 13545,
         "net": -25250,
-        "hands": 0,
-        "ach": 0
-      },
-      {
-        "u": "evangel0203",
-        "chips": 11650,
-        "net": -64900,
-        "hands": 0,
-        "ach": 0
-      },
-      {
-        "u": "corndawg3",
-        "chips": 10650,
-        "net": -196990,
         "hands": 0,
         "ach": 0
       },
@@ -239,29 +211,57 @@
       },
       {
         "u": "darkhorizon35",
-        "chips": 1600,
+        "chips": 2950,
         "net": -87250,
         "hands": 0,
         "ach": 0
       },
       {
+        "u": "brookswhynot",
+        "chips": 1755,
+        "net": -556168,
+        "hands": 0,
+        "ach": 0
+      },
+      {
         "u": "rhetti_",
-        "chips": 1250,
+        "chips": 1450,
         "net": -23300,
         "hands": 0,
         "ach": 0
       },
       {
-        "u": "brookswhynot",
-        "chips": 1205,
-        "net": -556168,
-        "hands": 1,
-        "ach": 4
-      },
-      {
         "u": "tallywackeriii",
         "chips": 650,
         "net": -600,
+        "hands": 0,
+        "ach": 0
+      },
+      {
+        "u": "corndawg3",
+        "chips": 0,
+        "net": -196990,
+        "hands": 0,
+        "ach": 0
+      },
+      {
+        "u": "aquadays",
+        "chips": 0,
+        "net": 54901,
+        "hands": 0,
+        "ach": 1
+      },
+      {
+        "u": "watchmespazout",
+        "chips": 0,
+        "net": -16300,
+        "hands": 0,
+        "ach": 0
+      },
+      {
+        "u": "evangel0203",
+        "chips": 0,
+        "net": -64900,
         "hands": 0,
         "ach": 0
       },
@@ -280,76 +280,82 @@
         "ach": 0
       }
     ],
-    "daily": [
-      {
-        "u": "brookswhynot",
-        "chips": 1205,
-        "net": 12706,
-        "hands": 1,
-        "ach": 4
-      },
-      {
-        "u": "flippy00",
-        "chips": 398680,
-        "net": 10000,
-        "hands": 1,
-        "ach": 3
-      }
-    ]
+    "daily": []
   },
-  "daily_highlights": {
-    "biggest_win": {
-      "u": "brookswhynot",
-      "cards": [
-        "8♦",
-        "8♥"
-      ],
-      "total": 16,
-      "bet": 11551,
-      "net": 12706,
-      "result": "win"
-    },
-    "biggest_bet": {
-      "u": "brookswhynot",
-      "cards": [
-        "8♦",
-        "8♥"
-      ],
-      "total": 16,
-      "bet": 11551,
-      "net": 12706,
-      "result": "win"
-    },
-    "most_hands": {
-      "u": "flippy00",
-      "n": 1
-    },
-    "best_streak": {
-      "u": "flippy00",
-      "n": 1
-    },
-    "best_poker": {
-      "u": "brookswhynot",
-      "rank": "pair",
-      "cards": [
-        "8♦",
-        "8♥"
-      ]
-    },
-    "most_cards_win": {
-      "u": "flippy00",
-      "cards": [
-        "J♣",
-        "4♥",
-        "5♣"
-      ],
-      "total": 19,
-      "bet": 10000,
-      "net": 10000,
-      "result": "win"
-    }
-  },
+  "daily_highlights": {},
   "daily_history": [
+    {
+      "label": "Nov 11",
+      "date": "2026-11-11",
+      "leaderboard": [
+        {
+          "u": "brookswhynot",
+          "chips": 1755,
+          "net": 12706,
+          "hands": 1,
+          "ach": 0
+        },
+        {
+          "u": "flippy00",
+          "chips": 398680,
+          "net": 10000,
+          "hands": 1,
+          "ach": 2
+        }
+      ],
+      "highlights": {
+        "biggest_win": {
+          "u": "brookswhynot",
+          "cards": [
+            "8♦",
+            "8♥"
+          ],
+          "total": 16,
+          "bet": 11551,
+          "net": 12706,
+          "result": "win"
+        },
+        "biggest_bet": {
+          "u": "brookswhynot",
+          "cards": [
+            "8♦",
+            "8♥"
+          ],
+          "total": 16,
+          "bet": 11551,
+          "net": 12706,
+          "result": "win"
+        },
+        "most_hands": {
+          "u": "flippy00",
+          "n": 1
+        },
+        "best_streak": {
+          "u": "flippy00",
+          "n": 1
+        },
+        "best_poker": {
+          "u": "brookswhynot",
+          "rank": "pair",
+          "cards": [
+            "8♦",
+            "8♥"
+          ]
+        },
+        "most_cards_win": {
+          "u": "flippy00",
+          "cards": [
+            "J♣",
+            "4♥",
+            "5♣"
+          ],
+          "total": 19,
+          "bet": 10000,
+          "net": 10000,
+          "result": "win"
+        }
+      }
+    },
     {
       "label": "Nov 04",
       "date": "2026-11-04",
@@ -419,7 +425,7 @@
           "chips": 398680,
           "net": -25000,
           "hands": 2,
-          "ach": 3
+          "ach": 2
         },
         {
           "u": "juicedracing",
@@ -517,10 +523,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -412809,
           "hands": 2,
-          "ach": 4
+          "ach": 0
         }
       ],
       "highlights": {
@@ -597,7 +603,7 @@
           "chips": 398680,
           "net": 87010,
           "hands": 2,
-          "ach": 3
+          "ach": 2
         },
         {
           "u": "juicedracing",
@@ -608,7 +614,7 @@
         },
         {
           "u": "rhetti_",
-          "chips": 1250,
+          "chips": 1450,
           "net": -40499,
           "hands": 3,
           "ach": 0
@@ -940,10 +946,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -333540,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         }
       ],
       "highlights": {
@@ -1120,10 +1126,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": 346100,
           "hands": 4,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "gatoraintplaying",
@@ -1232,7 +1238,7 @@
       "leaderboard": [
         {
           "u": "rhetti_",
-          "chips": 1250,
+          "chips": 1450,
           "net": -900,
           "hands": 1,
           "ach": 0
@@ -1439,7 +1445,7 @@
         },
         {
           "u": "rhetti_",
-          "chips": 1250,
+          "chips": 1450,
           "net": 19000,
           "hands": 3,
           "ach": 0
@@ -1460,10 +1466,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -15100,
           "hands": 2,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "pvtcrackpot",
@@ -1770,14 +1776,14 @@
         },
         {
           "u": "rhetti_",
-          "chips": 1250,
+          "chips": 1450,
           "net": -901,
           "hands": 1,
           "ach": 0
         },
         {
           "u": "darkhorizon35",
-          "chips": 1600,
+          "chips": 2950,
           "net": -63267,
           "hands": 1,
           "ach": 0
@@ -2164,10 +2170,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -8725,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -2257,10 +2263,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -6525,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         }
       ],
       "highlights": {
@@ -2683,7 +2689,7 @@
       "leaderboard": [
         {
           "u": "darkhorizon35",
-          "chips": 1600,
+          "chips": 2950,
           "net": -14976,
           "hands": 2,
           "ach": 0
@@ -2704,7 +2710,7 @@
         },
         {
           "u": "watchmespazout",
-          "chips": 15100,
+          "chips": 0,
           "net": -35000,
           "hands": 3,
           "ach": 0
@@ -2879,7 +2885,7 @@
         },
         {
           "u": "watchmespazout",
-          "chips": 15100,
+          "chips": 0,
           "net": 18700,
           "hands": 9,
           "ach": 0
@@ -2976,10 +2982,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -12255,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "larcen22",
@@ -4256,7 +4262,7 @@
           "chips": 398680,
           "net": 14333,
           "hands": 1,
-          "ach": 3
+          "ach": 2
         },
         {
           "u": "juicedracing",
@@ -4783,10 +4789,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -13545,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -5397,7 +5403,7 @@
         },
         {
           "u": "darkhorizon35",
-          "chips": 1600,
+          "chips": 2950,
           "net": 6002,
           "hands": 3,
           "ach": 0
@@ -5522,10 +5528,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -11900,
           "hands": 5,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "realiist1",
@@ -5619,10 +5625,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -12600,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "larcen22",
@@ -5797,17 +5803,17 @@
         },
         {
           "u": "darkhorizon35",
-          "chips": 1600,
+          "chips": 2950,
           "net": -4509,
           "hands": 1,
           "ach": 0
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -10150,
           "hands": 2,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -6107,10 +6113,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -5000,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "larcen22",
@@ -6290,10 +6296,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -9418,
           "hands": 3,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "larcen22",
@@ -6417,14 +6423,14 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -15832,
           "hands": 3,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "evangel0203",
-          "chips": 11650,
+          "chips": 0,
           "net": -44750,
           "hands": 1,
           "ach": 0
@@ -6544,10 +6550,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -30100,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         }
       ],
       "highlights": {
@@ -6645,10 +6651,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": 15025,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         }
       ],
       "highlights": {
@@ -6712,10 +6718,10 @@
       "leaderboard": [
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": 23525,
           "hands": 3,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "motionless",
@@ -6733,7 +6739,7 @@
         },
         {
           "u": "darkhorizon35",
-          "chips": 1600,
+          "chips": 2950,
           "net": -10500,
           "hands": 2,
           "ach": 0
@@ -6852,10 +6858,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -14950,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -6866,7 +6872,7 @@
         },
         {
           "u": "corndawg3",
-          "chips": 10650,
+          "chips": 0,
           "net": -196990,
           "hands": 1,
           "ach": 0
@@ -6932,7 +6938,7 @@
           "chips": 398680,
           "net": -18810,
           "hands": 2,
-          "ach": 3
+          "ach": 2
         },
         {
           "u": "juicedracing",
@@ -7028,7 +7034,7 @@
       "leaderboard": [
         {
           "u": "evangel0203",
-          "chips": 11650,
+          "chips": 0,
           "net": 0,
           "hands": 1,
           "ach": 0
@@ -7042,10 +7048,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -6200,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -7268,7 +7274,7 @@
       "leaderboard": [
         {
           "u": "aquadays",
-          "chips": 103101,
+          "chips": 0,
           "net": 54901,
           "hands": 2,
           "ach": 1
@@ -7296,14 +7302,14 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -10000,
           "hands": 1,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "evangel0203",
-          "chips": 11650,
+          "chips": 0,
           "net": -20150,
           "hands": 1,
           "ach": 0
@@ -7527,10 +7533,10 @@
         },
         {
           "u": "brookswhynot",
-          "chips": 1205,
+          "chips": 1755,
           "net": -24875,
           "hands": 4,
-          "ach": 4
+          "ach": 0
         },
         {
           "u": "juicedracing",
@@ -7843,20 +7849,16 @@
         }
       },
       "exact_change_win": {
-        "total": 1,
-        "holders": [
-          "brookswhynot"
-        ],
+        "total": 0,
+        "holders": [],
         "latest": {
           "u": "brookswhynot",
           "d": "2026-11-11"
         }
       },
       "big_nerve_win": {
-        "total": 1,
-        "holders": [
-          "brookswhynot"
-        ],
+        "total": 0,
+        "holders": [],
         "latest": {
           "u": "brookswhynot",
           "d": "2026-11-11"
@@ -8143,10 +8145,8 @@
         }
       },
       "lucky_escape": {
-        "total": 1,
-        "holders": [
-          "flippy00"
-        ],
+        "total": 0,
+        "holders": [],
         "latest": {
           "u": "flippy00",
           "d": "2026-11-11"
@@ -8201,10 +8201,8 @@
         }
       },
       "poker_pair_any": {
-        "total": 1,
-        "holders": [
-          "brookswhynot"
-        ],
+        "total": 0,
+        "holders": [],
         "latest": {
           "u": "brookswhynot",
           "d": "2026-11-11"
@@ -8435,10 +8433,8 @@
         }
       },
       "clean_poker_win": {
-        "total": 1,
-        "holders": [
-          "brookswhynot"
-        ],
+        "total": 0,
+        "holders": [],
         "latest": {
           "u": "brookswhynot",
           "d": "2026-11-11"
@@ -8473,17 +8469,10 @@
       },
       "flippy00": {
         "bank_builder_100k": "earned",
-        "bank_builder_250k": "earned",
-        "lucky_escape": "2026-10-10"
+        "bank_builder_250k": "earned"
       },
       "codycoyoteracing": {
         "bank_builder_100k": "earned"
-      },
-      "brookswhynot": {
-        "exact_change_win": "2026-04-25",
-        "big_nerve_win": "2026-04-25",
-        "poker_pair_any": "2026-05-04",
-        "clean_poker_win": "2026-05-04"
       }
     },
     "recent_unlocks": [
