@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-27T18:35:39.334651+00:00",
-    "total_catches": 23929,
+    "generated_at": "2026-11-27T18:46:56.605059+00:00",
+    "total_catches": 23930,
     "unique_catches": 375,
     "total_players": 816,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23929 catches"
+      "sub": "Since launch - 23930 catches"
     },
     "monthly": {
       "label": "November 2026",
@@ -356,10 +356,10 @@
       {
         "u": "juicedracing",
         "n": "juicedracing",
-        "g": 37445,
-        "c": 577,
-        "casts": 577,
-        "l": "Nov 04 2026"
+        "g": 37470,
+        "c": 578,
+        "casts": 578,
+        "l": "Nov 27 2026"
       },
       {
         "u": "jdawg250f",
@@ -6876,6 +6876,14 @@
         "l": "Nov 11 2026"
       },
       {
+        "u": "juicedracing",
+        "n": "juicedracing",
+        "g": 34,
+        "c": 2,
+        "casts": 2,
+        "l": "Nov 27 2026"
+      },
+      {
         "u": "kermit4life85",
         "n": "kermit4life85",
         "g": 15,
@@ -6898,18 +6906,28 @@
         "c": 1,
         "casts": 1,
         "l": "Nov 11 2026"
-      },
+      }
+    ],
+    "weekly": [
       {
         "u": "juicedracing",
         "n": "juicedracing",
-        "g": 9,
+        "g": 25,
         "c": 1,
         "casts": 1,
-        "l": "Nov 04 2026"
+        "l": "Nov 27 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "daily": [
+      {
+        "u": "juicedracing",
+        "n": "juicedracing",
+        "g": 25,
+        "c": 1,
+        "casts": 1,
+        "l": "Nov 27 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9182,6 +9200,13 @@
         "d": "Nov 11 2026"
       },
       {
+        "n": "juicedracing",
+        "i": "NOMEX SFI SHIFTER BOOT",
+        "v": 25,
+        "r": "Common",
+        "d": "Nov 27 2026"
+      },
+      {
         "n": "kermit4life85",
         "i": "Bristol Motor Speedway",
         "v": 15,
@@ -9201,17 +9226,26 @@
         "v": 10,
         "r": "Junk",
         "d": "Nov 11 2026"
-      },
-      {
-        "n": "juicedracing",
-        "i": "Annoying iRacer kid",
-        "v": 9,
-        "r": "Junk",
-        "d": "Nov 04 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "weekly": [
+      {
+        "n": "juicedracing",
+        "i": "NOMEX SFI SHIFTER BOOT",
+        "v": 25,
+        "r": "Common",
+        "d": "Nov 27 2026"
+      }
+    ],
+    "daily": [
+      {
+        "n": "juicedracing",
+        "i": "NOMEX SFI SHIFTER BOOT",
+        "v": 25,
+        "r": "Common",
+        "d": "Nov 27 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -22013,7 +22047,7 @@
       "n": "NOMEX SFI SHIFTER BOOT",
       "custom": true,
       "r": "Common",
-      "c": 142,
+      "c": 143,
       "h": "motionless",
       "v": 28,
       "w": 1.13
@@ -24288,7 +24322,7 @@
       "r": "Common",
       "custom": true,
       "desc": "NOMEX SFI SHIFTER BOOT NASCAR CUP, XFINITY, TRUCK, K N AND ARCA LEGAL.",
-      "c": 142,
+      "c": 143,
       "rec": "1.13 lb",
       "v": 28
     },
@@ -25987,6 +26021,14 @@
   ],
   "recent": [
     {
+      "u": "juicedracing",
+      "i": "NOMEX SFI SHIFTER BOOT",
+      "w": 0.99,
+      "v": 25,
+      "r": "Common",
+      "d": "Nov 27 2026"
+    },
+    {
       "u": "jdawg250f",
       "i": "Have a Yoga Breath",
       "w": 0.92,
@@ -26576,14 +26618,6 @@
       "w": 34.81,
       "v": 70,
       "r": "Rare",
-      "d": "Sep 16 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Caution!",
-      "w": 1.09,
-      "v": 11,
-      "r": "Junk",
       "d": "Sep 16 2026"
     }
   ]
