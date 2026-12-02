@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-27T18:46:56.605059+00:00",
+    "generated_at": "2026-12-02T20:57:21.322382+00:00",
     "total_catches": 23930,
     "unique_catches": 375,
     "total_players": 816,
@@ -275,15 +275,15 @@
       "sub": "Since launch - 23930 catches"
     },
     "monthly": {
-      "label": "November 2026",
+      "label": "December 2026",
       "sub": "Monthly Competition"
     },
     "weekly": {
-      "label": "Week of Nov 23",
+      "label": "Week of Nov 30",
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Nov 27 2026",
+      "label": "Dec 02 2026",
       "sub": "Today's Competition"
     }
   },
@@ -6818,118 +6818,44 @@
         "l": "Nov 26 2025"
       }
     ],
-    "monthly": [
-      {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 565,
-        "c": 9,
-        "casts": 9,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 223,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 04 2026"
-      },
-      {
-        "u": "gatoraintplaying",
-        "n": "gatoraintplaying",
-        "g": 139,
-        "c": 2,
-        "casts": 2,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "pvtcrackpot",
-        "n": "pvtcrackpot",
-        "g": 83,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "drewieblaster",
-        "n": "drewieblaster",
-        "g": 56,
-        "c": 2,
-        "casts": 2,
-        "l": "Nov 04 2026"
-      },
-      {
-        "u": "muskrat21",
-        "n": "muskrat21",
-        "g": 53,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 01 2026"
-      },
-      {
-        "u": "thetsho",
-        "n": "thetsho",
-        "g": 43,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "juicedracing",
-        "n": "juicedracing",
-        "g": 34,
-        "c": 2,
-        "casts": 2,
-        "l": "Nov 27 2026"
-      },
-      {
-        "u": "kermit4life85",
-        "n": "kermit4life85",
-        "g": 15,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "johnnyog54",
-        "n": "johnnyog54",
-        "g": 12,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 11 2026"
-      },
-      {
-        "u": "flippy00",
-        "n": "flippy00",
-        "g": 10,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 11 2026"
-      }
-    ],
-    "weekly": [
-      {
-        "u": "juicedracing",
-        "n": "juicedracing",
-        "g": 25,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 27 2026"
-      }
-    ],
-    "daily": [
-      {
-        "u": "juicedracing",
-        "n": "juicedracing",
-        "g": 25,
-        "c": 1,
-        "casts": 1,
-        "l": "Nov 27 2026"
-      }
-    ]
+    "monthly": [],
+    "weekly": [],
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 01",
+      "date": "2026-12-01",
+      "leaderboard": []
+    },
+    {
+      "label": "Nov 30",
+      "date": "2026-11-30",
+      "leaderboard": []
+    },
+    {
+      "label": "Nov 29",
+      "date": "2026-11-29",
+      "leaderboard": []
+    },
+    {
+      "label": "Nov 28",
+      "date": "2026-11-28",
+      "leaderboard": []
+    },
+    {
+      "label": "Nov 27",
+      "date": "2026-11-27",
+      "leaderboard": [
+        {
+          "n": "juicedracing",
+          "u": "juicedracing",
+          "g": 25,
+          "c": 1,
+          "l": "Nov 27 2026"
+        }
+      ]
+    },
     {
       "label": "Nov 26",
       "date": "2026-11-26",
@@ -6939,34 +6865,22 @@
       "label": "Nov 25",
       "date": "2026-11-25",
       "leaderboard": []
-    },
-    {
-      "label": "Nov 24",
-      "date": "2026-11-24",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 23",
-      "date": "2026-11-23",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 22",
-      "date": "2026-11-22",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 21",
-      "date": "2026-11-21",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 20",
-      "date": "2026-11-20",
-      "leaderboard": []
     }
   ],
   "weekly_history": [
+    {
+      "label": "Week of Nov 23",
+      "date": "2026-11-23",
+      "leaderboard": [
+        {
+          "n": "juicedracing",
+          "u": "juicedracing",
+          "g": 25,
+          "c": 1,
+          "l": "Nov 27 2026"
+        }
+      ]
+    },
     {
       "label": "Week of Nov 16",
       "date": "2026-11-16",
@@ -7196,36 +7110,92 @@
           "l": "Oct 10 2026"
         }
       ]
-    },
+    }
+  ],
+  "monthly_history": [
     {
-      "label": "Week of Sep 28",
-      "date": "2026-09-28",
+      "label": "November 2026",
+      "date": "2026-11",
       "leaderboard": [
         {
-          "n": "gatoraintplaying",
-          "u": "gatoraintplaying",
-          "g": 114,
-          "c": 2,
-          "l": "Oct 03 2026"
+          "n": "jdawg250f",
+          "u": "jdawg250f",
+          "g": 565,
+          "c": 9,
+          "l": "Nov 11 2026"
         },
         {
           "n": "beliron",
           "u": "beliron",
-          "g": 106,
-          "c": 2,
-          "l": "Sep 30 2026"
+          "g": 223,
+          "c": 1,
+          "l": "Nov 04 2026"
         },
         {
-          "n": "itzdubsta",
-          "u": "itzdubsta",
-          "g": 27,
+          "n": "gatoraintplaying",
+          "u": "gatoraintplaying",
+          "g": 139,
+          "c": 2,
+          "l": "Nov 11 2026"
+        },
+        {
+          "n": "pvtcrackpot",
+          "u": "pvtcrackpot",
+          "g": 83,
           "c": 1,
-          "l": "Oct 03 2026"
+          "l": "Nov 11 2026"
+        },
+        {
+          "n": "drewieblaster",
+          "u": "drewieblaster",
+          "g": 56,
+          "c": 2,
+          "l": "Nov 04 2026"
+        },
+        {
+          "n": "muskrat21",
+          "u": "muskrat21",
+          "g": 53,
+          "c": 1,
+          "l": "Nov 01 2026"
+        },
+        {
+          "n": "thetsho",
+          "u": "thetsho",
+          "g": 43,
+          "c": 1,
+          "l": "Nov 11 2026"
+        },
+        {
+          "n": "juicedracing",
+          "u": "juicedracing",
+          "g": 34,
+          "c": 2,
+          "l": "Nov 27 2026"
+        },
+        {
+          "n": "kermit4life85",
+          "u": "kermit4life85",
+          "g": 15,
+          "c": 1,
+          "l": "Nov 11 2026"
+        },
+        {
+          "n": "johnnyog54",
+          "u": "johnnyog54",
+          "g": 12,
+          "c": 1,
+          "l": "Nov 11 2026"
+        },
+        {
+          "n": "flippy00",
+          "u": "flippy00",
+          "g": 10,
+          "c": 1,
+          "l": "Nov 11 2026"
         }
       ]
-    }
-  ],
-  "monthly_history": [
+    },
     {
       "label": "October 2026",
       "date": "2026-10",
@@ -8788,187 +8758,6 @@
           "l": "Dec 29 2025"
         }
       ]
-    },
-    {
-      "label": "November 2025",
-      "date": "2025-11",
-      "leaderboard": [
-        {
-          "n": "brookswhynot",
-          "u": "brookswhynot",
-          "g": 3017,
-          "c": 11,
-          "l": "Nov 24 2025"
-        },
-        {
-          "n": "drewieblaster",
-          "u": "drewieblaster",
-          "g": 1132,
-          "c": 7,
-          "l": "Nov 22 2025"
-        },
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 1046,
-          "c": 6,
-          "l": "Nov 15 2025"
-        },
-        {
-          "n": "benwysard",
-          "u": "benwysard",
-          "g": 478,
-          "c": 2,
-          "l": "Nov 24 2025"
-        },
-        {
-          "n": "darkhorizon35",
-          "u": "darkhorizon35",
-          "g": 462,
-          "c": 4,
-          "l": "Nov 29 2025"
-        },
-        {
-          "n": "flippy00",
-          "u": "flippy00",
-          "g": 379,
-          "c": 6,
-          "l": "Nov 29 2025"
-        },
-        {
-          "n": "mrchubs845",
-          "u": "mrchubs845",
-          "g": 340,
-          "c": 1,
-          "l": "Nov 01 2025"
-        },
-        {
-          "n": "danfzzl",
-          "u": "danfzzl",
-          "g": 304,
-          "c": 2,
-          "l": "Nov 29 2025"
-        },
-        {
-          "n": "oswakabb",
-          "u": "oswakabb",
-          "g": 261,
-          "c": 1,
-          "l": "Nov 08 2025"
-        },
-        {
-          "n": "gatoraintplaying",
-          "u": "gatoraintplaying",
-          "g": 226,
-          "c": 2,
-          "l": "Nov 15 2025"
-        },
-        {
-          "n": "dougiracing",
-          "u": "dougiracing",
-          "g": 188,
-          "c": 2,
-          "l": "Nov 14 2025"
-        },
-        {
-          "n": "yoitsdlowe",
-          "u": "yoitsdlowe",
-          "g": 174,
-          "c": 2,
-          "l": "Nov 24 2025"
-        },
-        {
-          "n": "codycoyoteracing",
-          "u": "codycoyoteracing",
-          "g": 132,
-          "c": 1,
-          "l": "Nov 05 2025"
-        },
-        {
-          "n": "pvtcrock",
-          "u": "pvtcrock",
-          "g": 114,
-          "c": 1,
-          "l": "Nov 24 2025"
-        },
-        {
-          "n": "reggaeshark4812",
-          "u": "reggaeshark4812",
-          "g": 113,
-          "c": 1,
-          "l": "Nov 29 2025"
-        },
-        {
-          "n": "vanilia27xxx",
-          "u": "vanilia27xxx",
-          "g": 92,
-          "c": 1,
-          "l": "Nov 22 2025"
-        },
-        {
-          "n": "tybonational",
-          "u": "tybonational",
-          "g": 81,
-          "c": 1,
-          "l": "Nov 27 2025"
-        },
-        {
-          "n": "frequentfeeder",
-          "u": "frequentfeeder",
-          "g": 80,
-          "c": 1,
-          "l": "Nov 11 2025"
-        },
-        {
-          "n": "takeru__daw",
-          "u": "takeru__daw",
-          "g": 75,
-          "c": 1,
-          "l": "Nov 08 2025"
-        },
-        {
-          "n": "dogger_101",
-          "u": "dogger_101",
-          "g": 74,
-          "c": 1,
-          "l": "Nov 19 2025"
-        },
-        {
-          "n": "badoshk",
-          "u": "badoshk",
-          "g": 65,
-          "c": 1,
-          "l": "Nov 11 2025"
-        },
-        {
-          "n": "juicedracing",
-          "u": "juicedracing",
-          "g": 63,
-          "c": 1,
-          "l": "Nov 03 2025"
-        },
-        {
-          "n": "faceliss",
-          "u": "faceliss",
-          "g": 56,
-          "c": 1,
-          "l": "Nov 05 2025"
-        },
-        {
-          "n": "ironlegacy_",
-          "u": "ironlegacy_",
-          "g": 42,
-          "c": 3,
-          "l": "Nov 24 2025"
-        },
-        {
-          "n": "showtime_84",
-          "u": "showtime_84",
-          "g": 40,
-          "c": 1,
-          "l": "Nov 05 2025"
-        }
-      ]
     }
   ],
   "best_catch": {
@@ -9149,103 +8938,9 @@
         "d": "Jan 22 2025"
       }
     ],
-    "monthly": [
-      {
-        "n": "beliron",
-        "i": "Micro Sprint Chassis",
-        "v": 223,
-        "r": "Epic",
-        "d": "Nov 04 2026"
-      },
-      {
-        "n": "jdawg250f",
-        "i": "TR160 Mk4 Racing Simulator",
-        "v": 189,
-        "r": "Epic",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "gatoraintplaying",
-        "i": "Xfinity Mustang",
-        "v": 137,
-        "r": "Rare",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "pvtcrackpot",
-        "i": "Bonytail Chub",
-        "v": 83,
-        "r": "Rare",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "drewieblaster",
-        "i": "Floor Jack",
-        "v": 55,
-        "r": "Uncommon",
-        "d": "Nov 04 2026"
-      },
-      {
-        "n": "muskrat21",
-        "i": "Have a Yoga Breath",
-        "v": 53,
-        "r": "Uncommon",
-        "d": "Nov 01 2026"
-      },
-      {
-        "n": "thetsho",
-        "i": "Iowa Speedway",
-        "v": 43,
-        "r": "Uncommon",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "juicedracing",
-        "i": "NOMEX SFI SHIFTER BOOT",
-        "v": 25,
-        "r": "Common",
-        "d": "Nov 27 2026"
-      },
-      {
-        "n": "kermit4life85",
-        "i": "Bristol Motor Speedway",
-        "v": 15,
-        "r": "Common",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "johnnyog54",
-        "i": "Trout",
-        "v": 12,
-        "r": "Common",
-        "d": "Nov 11 2026"
-      },
-      {
-        "n": "flippy00",
-        "i": "Vape",
-        "v": 10,
-        "r": "Junk",
-        "d": "Nov 11 2026"
-      }
-    ],
-    "weekly": [
-      {
-        "n": "juicedracing",
-        "i": "NOMEX SFI SHIFTER BOOT",
-        "v": 25,
-        "r": "Common",
-        "d": "Nov 27 2026"
-      }
-    ],
-    "daily": [
-      {
-        "n": "juicedracing",
-        "i": "NOMEX SFI SHIFTER BOOT",
-        "v": 25,
-        "r": "Common",
-        "d": "Nov 27 2026"
-      }
-    ]
+    "monthly": [],
+    "weekly": [],
+    "daily": []
   },
   "achievements": {
     "stream": {
