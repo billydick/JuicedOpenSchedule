@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T20:57:21.322382+00:00",
-    "total_catches": 23930,
+    "generated_at": "2026-12-02T22:00:53.622949+00:00",
+    "total_catches": 23931,
     "unique_catches": 375,
     "total_players": 816,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23930 catches"
+      "sub": "Since launch - 23931 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -548,10 +548,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 11007,
-        "c": 129,
-        "casts": 129,
-        "l": "Nov 04 2026"
+        "g": 11088,
+        "c": 130,
+        "casts": 130,
+        "l": "Dec 02 2026"
       },
       {
         "u": "stoofi1992",
@@ -6818,9 +6818,36 @@
         "l": "Nov 26 2025"
       }
     ],
-    "monthly": [],
-    "weekly": [],
-    "daily": []
+    "monthly": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 81,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 02 2026"
+      }
+    ],
+    "weekly": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 81,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 02 2026"
+      }
+    ],
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 81,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 02 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -8938,9 +8965,33 @@
         "d": "Jan 22 2025"
       }
     ],
-    "monthly": [],
-    "weekly": [],
-    "daily": []
+    "monthly": [
+      {
+        "n": "beliron",
+        "i": "Kansas Speedway",
+        "v": 81,
+        "r": "Rare",
+        "d": "Dec 02 2026"
+      }
+    ],
+    "weekly": [
+      {
+        "n": "beliron",
+        "i": "Kansas Speedway",
+        "v": 81,
+        "r": "Rare",
+        "d": "Dec 02 2026"
+      }
+    ],
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "Kansas Speedway",
+        "v": 81,
+        "r": "Rare",
+        "d": "Dec 02 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -11425,7 +11476,7 @@
         }
       },
       "nascar_pass": {
-        "total": 54,
+        "total": 55,
         "holders": [
           "riflehog",
           "hitmanjack3",
@@ -11480,11 +11531,12 @@
           "brookswhynot",
           "grumpymitch1",
           "nellafella",
-          "thesaucypanda2"
+          "thesaucypanda2",
+          "beliron"
         ],
         "latest": {
-          "u": "thesaucypanda2",
-          "d": "Jul 09 2026"
+          "u": "beliron",
+          "d": "Dec 02 2026"
         }
       },
       "century": {
@@ -12757,7 +12809,7 @@
         }
       },
       "win_month": {
-        "total": 12,
+        "total": 13,
         "holders": [
           "zee20ate",
           "wintergofast",
@@ -12770,11 +12822,12 @@
           "brookswhynot",
           "showtime_84",
           "nellafella",
-          "jdawg250f"
+          "jdawg250f",
+          "beliron"
         ],
         "latest": {
-          "u": "jdawg250f",
-          "d": "Nov 11 2026"
+          "u": "beliron",
+          "d": "Dec 02 2026"
         }
       },
       "the_market": {
@@ -17155,6 +17208,7 @@
         "the_regulars": "Jun 08 2026",
         "walk_in": "Jun 07 2025",
         "regular_weight": "May 07 2026",
+        "nascar_pass": "Dec 02 2026",
         "century": "Jun 17 2026",
         "dex_hunter": "Apr 27 2026",
         "completionist": "Jul 06 2026",
@@ -17164,6 +17218,7 @@
         "triple_crown": "Jun 17 2026",
         "leg_epic_day": "Jun 17 2026",
         "win_week": "Nov 05 2025",
+        "win_month": "Dec 02 2026",
         "golden_cast": "Jun 07 2025",
         "legend_hunter": "May 04 2026"
       },
@@ -20401,7 +20456,7 @@
       "n": "Kansas Speedway",
       "custom": true,
       "r": "Rare",
-      "c": 38,
+      "c": 39,
       "h": "justingamez",
       "v": 113,
       "w": 112.6
@@ -24539,7 +24594,7 @@
       "r": "Rare",
       "custom": true,
       "desc": "5th @ Kansas, keep grindin",
-      "c": 38,
+      "c": 39,
       "rec": "112.60 lb",
       "v": 113
     },
@@ -25716,6 +25771,14 @@
   ],
   "recent": [
     {
+      "u": "beliron",
+      "i": "Kansas Speedway",
+      "w": 80.84,
+      "v": 81,
+      "r": "Rare",
+      "d": "Dec 02 2026"
+    },
+    {
       "u": "juicedracing",
       "i": "NOMEX SFI SHIFTER BOOT",
       "w": 0.99,
@@ -26305,14 +26368,6 @@
       "w": 0.81,
       "v": 1,
       "r": "Junk",
-      "d": "Sep 16 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Olive Ridley Turtle",
-      "w": 34.81,
-      "v": 70,
-      "r": "Rare",
       "d": "Sep 16 2026"
     }
   ]
