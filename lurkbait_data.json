@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T01:30:54.271019+00:00",
+    "generated_at": "2026-12-03T18:47:24.833444+00:00",
     "total_catches": 23932,
     "unique_catches": 375,
     "total_players": 816,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 02 2026",
+      "label": "Dec 03 2026",
       "sub": "Today's Competition"
     }
   },
@@ -6838,18 +6838,22 @@
         "l": "Dec 02 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 83,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 02 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 02",
+      "date": "2026-12-02",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 83,
+          "c": 2,
+          "l": "Dec 02 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 01",
       "date": "2026-12-01",
@@ -6886,11 +6890,6 @@
     {
       "label": "Nov 26",
       "date": "2026-11-26",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 25",
-      "date": "2026-11-25",
       "leaderboard": []
     }
   ],
@@ -8983,15 +8982,7 @@
         "d": "Dec 02 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Kansas Speedway",
-        "v": 81,
-        "r": "Rare",
-        "d": "Dec 02 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
