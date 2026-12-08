@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T02:21:20.980370+00:00",
+    "generated_at": "2026-12-08T23:27:47.553417+00:00",
     "total_catches": 23954,
     "unique_catches": 375,
     "total_players": 823,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 07 2026",
+      "label": "Dec 08 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7030,34 +7030,36 @@
         "l": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 111,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 07 2026"
-      },
-      {
-        "u": "johnnyog54",
-        "n": "johnnyog54",
-        "g": 50,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 07 2026"
-      },
-      {
-        "u": "brookswhynot",
-        "n": "brookswhynot",
-        "g": 6,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 07 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 07",
+      "date": "2026-12-07",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 111,
+          "c": 1,
+          "l": "Dec 07 2026"
+        },
+        {
+          "n": "johnnyog54",
+          "u": "johnnyog54",
+          "g": 50,
+          "c": 2,
+          "l": "Dec 07 2026"
+        },
+        {
+          "n": "brookswhynot",
+          "u": "brookswhynot",
+          "g": 6,
+          "c": 1,
+          "l": "Dec 07 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 06",
       "date": "2026-12-06",
@@ -7200,11 +7202,6 @@
     {
       "label": "Dec 01",
       "date": "2026-12-01",
-      "leaderboard": []
-    },
-    {
-      "label": "Nov 30",
-      "date": "2026-11-30",
       "leaderboard": []
     }
   ],
@@ -9521,29 +9518,7 @@
         "d": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Zane Smith",
-        "v": 111,
-        "r": "Rare",
-        "d": "Dec 07 2026"
-      },
-      {
-        "n": "johnnyog54",
-        "i": "Butterfly Fish",
-        "v": 40,
-        "r": "Uncommon",
-        "d": "Dec 07 2026"
-      },
-      {
-        "n": "brookswhynot",
-        "i": "Fish Cracker",
-        "v": 6,
-        "r": "Junk",
-        "d": "Dec 07 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
