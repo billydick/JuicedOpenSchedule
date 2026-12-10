@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T02:25:07.730359+00:00",
+    "generated_at": "2026-12-10T00:50:50.246037+00:00",
     "total_catches": 23957,
     "unique_catches": 375,
     "total_players": 823,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 08 2026",
+      "label": "Dec 09 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7030,26 +7030,29 @@
         "l": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 53,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 08 2026"
-      },
-      {
-        "u": "johnnyog54",
-        "n": "johnnyog54",
-        "g": 26,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 08 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 08",
+      "date": "2026-12-08",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 53,
+          "c": 1,
+          "l": "Dec 08 2026"
+        },
+        {
+          "n": "johnnyog54",
+          "u": "johnnyog54",
+          "g": 26,
+          "c": 2,
+          "l": "Dec 08 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 07",
       "date": "2026-12-07",
@@ -7215,11 +7218,6 @@
           "l": "Dec 02 2026"
         }
       ]
-    },
-    {
-      "label": "Dec 01",
-      "date": "2026-12-01",
-      "leaderboard": []
     }
   ],
   "weekly_history": [
@@ -9535,22 +9533,7 @@
         "d": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Auto Club Speedway",
-        "v": 53,
-        "r": "Rare",
-        "d": "Dec 08 2026"
-      },
-      {
-        "n": "johnnyog54",
-        "i": "Bubbly",
-        "v": 17,
-        "r": "Common",
-        "d": "Dec 08 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
