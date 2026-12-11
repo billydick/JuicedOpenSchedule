@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T17:35:03.712670+00:00",
-    "total_catches": 23958,
+    "generated_at": "2026-12-11T17:41:15.748313+00:00",
+    "total_catches": 23959,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23958 catches"
+      "sub": "Since launch - 23959 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -348,10 +348,10 @@
       {
         "u": "juicedracing",
         "n": "juicedracing",
-        "g": 37521,
-        "c": 579,
-        "casts": 579,
-        "l": "Dec 05 2026"
+        "g": 37600,
+        "c": 580,
+        "casts": 580,
+        "l": "Dec 11 2026"
       },
       {
         "u": "benwysard",
@@ -6932,6 +6932,14 @@
         "l": "Dec 05 2026"
       },
       {
+        "u": "juicedracing",
+        "n": "juicedracing",
+        "g": 130,
+        "c": 2,
+        "casts": 2,
+        "l": "Dec 11 2026"
+      },
+      {
         "u": "purple_racingcataclysm",
         "n": "purple_racingcataclysm",
         "g": 98,
@@ -6959,14 +6967,6 @@
         "u": "lubo_87_",
         "n": "lubo_87_",
         "g": 52,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 05 2026"
-      },
-      {
-        "u": "juicedracing",
-        "n": "juicedracing",
-        "g": 51,
         "c": 1,
         "casts": 1,
         "l": "Dec 05 2026"
@@ -7014,6 +7014,14 @@
         "l": "Dec 09 2026"
       },
       {
+        "u": "juicedracing",
+        "n": "juicedracing",
+        "g": 79,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 11 2026"
+      },
+      {
         "u": "johnnyog54",
         "n": "johnnyog54",
         "g": 76,
@@ -7030,7 +7038,16 @@
         "l": "Dec 07 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "u": "juicedracing",
+        "n": "juicedracing",
+        "g": 79,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 11 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9461,6 +9478,13 @@
         "d": "Dec 05 2026"
       },
       {
+        "n": "juicedracing",
+        "i": "Jellyfish Plushie",
+        "v": 79,
+        "r": "Rare",
+        "d": "Dec 11 2026"
+      },
+      {
         "n": "truckinneeun",
         "i": "HANS Device",
         "v": 54,
@@ -9471,13 +9495,6 @@
         "n": "lubo_87_",
         "i": "Brennan Poole",
         "v": 52,
-        "r": "Uncommon",
-        "d": "Dec 05 2026"
-      },
-      {
-        "n": "juicedracing",
-        "i": "Brennan Poole",
-        "v": 51,
         "r": "Uncommon",
         "d": "Dec 05 2026"
       },
@@ -9519,6 +9536,13 @@
         "d": "Dec 09 2026"
       },
       {
+        "n": "juicedracing",
+        "i": "Jellyfish Plushie",
+        "v": 79,
+        "r": "Rare",
+        "d": "Dec 11 2026"
+      },
+      {
         "n": "johnnyog54",
         "i": "Butterfly Fish",
         "v": 40,
@@ -9533,7 +9557,15 @@
         "d": "Dec 07 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "n": "juicedracing",
+        "i": "Jellyfish Plushie",
+        "v": 79,
+        "r": "Rare",
+        "d": "Dec 11 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -21372,7 +21404,7 @@
       "n": "Jellyfish Plushie",
       "custom": false,
       "r": "Rare",
-      "c": 63,
+      "c": 64,
       "h": "goetzlife",
       "v": 101,
       "w": 0.56
@@ -23530,7 +23562,7 @@
       "r": "Rare",
       "custom": false,
       "desc": "",
-      "c": 63,
+      "c": 64,
       "rec": "0.56 lb",
       "v": 101
     },
@@ -26363,6 +26395,14 @@
   ],
   "recent": [
     {
+      "u": "juicedracing",
+      "i": "Jellyfish Plushie",
+      "w": 0.44,
+      "v": 79,
+      "r": "Rare",
+      "d": "Dec 11 2026"
+    },
+    {
       "u": "beliron",
       "i": "Xfinity Camaro",
       "w": 95.79,
@@ -26952,14 +26992,6 @@
       "w": 57.05,
       "v": 73,
       "r": "Rare",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "pvtcrackpot",
-      "i": "$25 iRacing Creds",
-      "w": 1.1,
-      "v": 27,
-      "r": "Common",
       "d": "Oct 24 2026"
     }
   ]
