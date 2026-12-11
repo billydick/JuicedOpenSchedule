@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T01:30:15.513068+00:00",
+    "generated_at": "2026-12-11T03:00:20.750443+00:00",
     "total_catches": 23958,
     "unique_catches": 375,
     "total_players": 823,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 09 2026",
+      "label": "Dec 10 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7030,18 +7030,22 @@
         "l": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 120,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 09 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 09",
+      "date": "2026-12-09",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 120,
+          "c": 1,
+          "l": "Dec 09 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 08",
       "date": "2026-12-08",
@@ -7214,19 +7218,6 @@
       "label": "Dec 03",
       "date": "2026-12-03",
       "leaderboard": []
-    },
-    {
-      "label": "Dec 02",
-      "date": "2026-12-02",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 83,
-          "c": 2,
-          "l": "Dec 02 2026"
-        }
-      ]
     }
   ],
   "weekly_history": [
@@ -9542,15 +9533,7 @@
         "d": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Xfinity Camaro",
-        "v": 120,
-        "r": "Rare",
-        "d": "Dec 09 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
