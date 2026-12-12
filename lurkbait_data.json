@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T23:47:53.394144+00:00",
-    "total_catches": 23961,
+    "generated_at": "2026-12-12T23:49:59.752305+00:00",
+    "total_catches": 23962,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23961 catches"
+      "sub": "Since launch - 23962 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -538,20 +538,20 @@
         "l": "Jun 03 2026"
       },
       {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 11470,
+        "c": 135,
+        "casts": 135,
+        "l": "Dec 12 2026"
+      },
+      {
         "u": "jowinslow",
         "n": "jowinslow",
         "g": 11468,
         "c": 132,
         "casts": 132,
         "l": "Aug 03 2025"
-      },
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 11374,
-        "c": 134,
-        "casts": 134,
-        "l": "Dec 09 2026"
       },
       {
         "u": "stoofi1992",
@@ -6878,10 +6878,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 367,
-        "c": 5,
-        "casts": 5,
-        "l": "Dec 09 2026"
+        "g": 463,
+        "c": 6,
+        "casts": 6,
+        "l": "Dec 12 2026"
       },
       {
         "u": "johnnyog54",
@@ -7008,10 +7008,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 284,
-        "c": 3,
-        "casts": 3,
-        "l": "Dec 09 2026"
+        "g": 380,
+        "c": 4,
+        "casts": 4,
+        "l": "Dec 12 2026"
       },
       {
         "u": "juicedracing",
@@ -7039,6 +7039,14 @@
       }
     ],
     "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 96,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 12 2026"
+      },
       {
         "u": "juicedracing",
         "n": "juicedracing",
@@ -9574,6 +9582,13 @@
       }
     ],
     "daily": [
+      {
+        "n": "beliron",
+        "i": "Sunfish",
+        "v": 96,
+        "r": "Rare",
+        "d": "Dec 12 2026"
+      },
       {
         "n": "juicedracing",
         "i": "Bike",
@@ -21220,7 +21235,7 @@
       "n": "Sunfish",
       "custom": false,
       "r": "Rare",
-      "c": 65,
+      "c": 66,
       "h": "maden3w",
       "v": 112,
       "w": 1010.84
@@ -23702,7 +23717,7 @@
       "r": "Rare",
       "custom": false,
       "desc": "",
-      "c": 65,
+      "c": 66,
       "rec": "1010.84 lb",
       "v": 112
     },
@@ -26418,6 +26433,14 @@
   ],
   "recent": [
     {
+      "u": "beliron",
+      "i": "Sunfish",
+      "w": 859.7,
+      "v": 96,
+      "r": "Rare",
+      "d": "Dec 12 2026"
+    },
+    {
       "u": "juicedracing",
       "i": "Bike",
       "w": 9.24,
@@ -27007,14 +27030,6 @@
       "w": 195.48,
       "v": 64,
       "r": "Rare",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Duck Duck Ghoul",
-      "w": 1.83,
-      "v": 164,
-      "r": "Epic",
       "d": "Oct 24 2026"
     }
   ]
