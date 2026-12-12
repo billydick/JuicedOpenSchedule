@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T17:41:15.748313+00:00",
+    "generated_at": "2026-12-12T22:55:38.865747+00:00",
     "total_catches": 23959,
     "unique_catches": 375,
     "total_players": 823,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 11 2026",
+      "label": "Dec 12 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7038,18 +7038,22 @@
         "l": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "juicedracing",
-        "n": "juicedracing",
-        "g": 79,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 11 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 11",
+      "date": "2026-12-11",
+      "leaderboard": [
+        {
+          "n": "juicedracing",
+          "u": "juicedracing",
+          "g": 79,
+          "c": 1,
+          "l": "Dec 11 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 10",
       "date": "2026-12-10",
@@ -7230,11 +7234,6 @@
           "l": "Dec 05 2026"
         }
       ]
-    },
-    {
-      "label": "Dec 04",
-      "date": "2026-12-04",
-      "leaderboard": []
     }
   ],
   "weekly_history": [
@@ -9557,15 +9556,7 @@
         "d": "Dec 07 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "juicedracing",
-        "i": "Jellyfish Plushie",
-        "v": 79,
-        "r": "Rare",
-        "d": "Dec 11 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
