@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T18:26:32.283115+00:00",
-    "total_catches": 23962,
+    "generated_at": "2026-12-16T21:34:58.890781+00:00",
+    "total_catches": 23963,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23962 catches"
+      "sub": "Since launch - 23963 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -364,10 +364,10 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 36605,
-        "c": 518,
-        "casts": 518,
-        "l": "Nov 11 2026"
+        "g": 36606,
+        "c": 519,
+        "casts": 519,
+        "l": "Dec 16 2026"
       },
       {
         "u": "karnalsanders",
@@ -7002,10 +7002,36 @@
         "c": 1,
         "casts": 1,
         "l": "Dec 05 2026"
+      },
+      {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 1,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 16 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "weekly": [
+      {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 1,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 16 2026"
+      }
+    ],
+    "daily": [
+      {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 1,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 16 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9349,10 +9375,33 @@
         "v": 2,
         "r": "Junk",
         "d": "Dec 05 2026"
+      },
+      {
+        "n": "jdawg250f",
+        "i": "Richmond Raceway",
+        "v": 1,
+        "r": "Junk",
+        "d": "Dec 16 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "weekly": [
+      {
+        "n": "jdawg250f",
+        "i": "Richmond Raceway",
+        "v": 1,
+        "r": "Junk",
+        "d": "Dec 16 2026"
+      }
+    ],
+    "daily": [
+      {
+        "n": "jdawg250f",
+        "i": "Richmond Raceway",
+        "v": 1,
+        "r": "Junk",
+        "d": "Dec 16 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -22442,7 +22491,7 @@
       "n": "Richmond Raceway",
       "custom": true,
       "r": "Common",
-      "c": 142,
+      "c": 143,
       "h": "benwysard",
       "v": 1,
       "w": 225.18
@@ -24969,7 +25018,7 @@
       "r": "Junk",
       "custom": true,
       "desc": "You wreck at Richmond, better luck next time!",
-      "c": 142,
+      "c": 143,
       "rec": "225.18 lb",
       "v": 1
     },
@@ -26182,6 +26231,14 @@
   ],
   "recent": [
     {
+      "u": "jdawg250f",
+      "i": "Richmond Raceway",
+      "w": 169.68,
+      "v": 1,
+      "r": "Junk",
+      "d": "Dec 16 2026"
+    },
+    {
       "u": "beliron",
       "i": "Sunfish",
       "w": 859.7,
@@ -26771,14 +26828,6 @@
       "w": 0.45,
       "v": 5,
       "r": "Junk",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "flippy00",
-      "i": "Auto Club Speedway",
-      "w": 195.48,
-      "v": 64,
-      "r": "Rare",
       "d": "Oct 24 2026"
     }
   ]
