@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:42:15.547044+00:00",
-    "total_catches": 23964,
+    "generated_at": "2026-12-17T07:15:33.572422+00:00",
+    "total_catches": 23965,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23964 catches"
+      "sub": "Since launch - 23965 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -364,9 +364,9 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 36606,
-        "c": 519,
-        "casts": 519,
+        "g": 36618,
+        "c": 520,
+        "casts": 520,
         "l": "Dec 16 2026"
       },
       {
@@ -6988,6 +6988,14 @@
         "l": "Dec 05 2026"
       },
       {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 13,
+        "c": 2,
+        "casts": 2,
+        "l": "Dec 16 2026"
+      },
+      {
         "u": "strudel_1337",
         "n": "strudel_1337",
         "g": 6,
@@ -7002,29 +7010,21 @@
         "c": 1,
         "casts": 1,
         "l": "Dec 05 2026"
-      },
-      {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 1,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 16 2026"
       }
     ],
     "weekly": [
       {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 5,
-        "c": 1,
-        "casts": 1,
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 13,
+        "c": 2,
+        "casts": 2,
         "l": "Dec 16 2026"
       },
       {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 1,
+        "u": "beliron",
+        "n": "beliron",
+        "g": 5,
         "c": 1,
         "casts": 1,
         "l": "Dec 16 2026"
@@ -7032,17 +7032,17 @@
     ],
     "daily": [
       {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 5,
-        "c": 1,
-        "casts": 1,
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 13,
+        "c": 2,
+        "casts": 2,
         "l": "Dec 16 2026"
       },
       {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 1,
+        "u": "beliron",
+        "n": "beliron",
+        "g": 5,
         "c": 1,
         "casts": 1,
         "l": "Dec 16 2026"
@@ -9379,6 +9379,13 @@
         "d": "Dec 05 2026"
       },
       {
+        "n": "jdawg250f",
+        "i": "Carp",
+        "v": 12,
+        "r": "Common",
+        "d": "Dec 16 2026"
+      },
+      {
         "n": "strudel_1337",
         "i": "Cody Ware",
         "v": 6,
@@ -9391,43 +9398,36 @@
         "v": 2,
         "r": "Junk",
         "d": "Dec 05 2026"
-      },
-      {
-        "n": "jdawg250f",
-        "i": "Richmond Raceway",
-        "v": 1,
-        "r": "Junk",
-        "d": "Dec 16 2026"
       }
     ],
     "weekly": [
       {
-        "n": "beliron",
-        "i": "Henrys Shoe",
-        "v": 5,
-        "r": "Junk",
+        "n": "jdawg250f",
+        "i": "Carp",
+        "v": 12,
+        "r": "Common",
         "d": "Dec 16 2026"
       },
       {
-        "n": "jdawg250f",
-        "i": "Richmond Raceway",
-        "v": 1,
+        "n": "beliron",
+        "i": "Henrys Shoe",
+        "v": 5,
         "r": "Junk",
         "d": "Dec 16 2026"
       }
     ],
     "daily": [
       {
-        "n": "beliron",
-        "i": "Henrys Shoe",
-        "v": 5,
-        "r": "Junk",
+        "n": "jdawg250f",
+        "i": "Carp",
+        "v": 12,
+        "r": "Common",
         "d": "Dec 16 2026"
       },
       {
-        "n": "jdawg250f",
-        "i": "Richmond Raceway",
-        "v": 1,
+        "n": "beliron",
+        "i": "Henrys Shoe",
+        "v": 5,
         "r": "Junk",
         "d": "Dec 16 2026"
       }
@@ -22368,7 +22368,7 @@
       "n": "Carp",
       "custom": false,
       "r": "Common",
-      "c": 168,
+      "c": 169,
       "h": "78motu78",
       "v": 17,
       "w": 9.03
@@ -23356,7 +23356,7 @@
       "r": "Common",
       "custom": false,
       "desc": "",
-      "c": 168,
+      "c": 169,
       "rec": "9.03 lb",
       "v": 17
     },
@@ -26261,6 +26261,14 @@
   ],
   "recent": [
     {
+      "u": "jdawg250f",
+      "i": "Carp",
+      "w": 6.59,
+      "v": 12,
+      "r": "Common",
+      "d": "Dec 16 2026"
+    },
+    {
       "u": "beliron",
       "i": "Henrys Shoe",
       "w": 2.03,
@@ -26850,14 +26858,6 @@
       "w": 0.98,
       "v": 49,
       "r": "Uncommon",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Justin Haley",
-      "w": 8.48,
-      "v": 1,
-      "r": "Junk",
       "d": "Oct 24 2026"
     }
   ]
