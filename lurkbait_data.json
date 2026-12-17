@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T07:15:33.572422+00:00",
-    "total_catches": 23965,
+    "generated_at": "2026-12-17T07:22:45.811682+00:00",
+    "total_catches": 23966,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23965 catches"
+      "sub": "Since launch - 23966 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -364,9 +364,9 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 36618,
-        "c": 520,
-        "casts": 520,
+        "g": 36899,
+        "c": 521,
+        "casts": 521,
         "l": "Dec 16 2026"
       },
       {
@@ -6892,6 +6892,14 @@
         "l": "Dec 12 2026"
       },
       {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 294,
+        "c": 3,
+        "casts": 3,
+        "l": "Dec 16 2026"
+      },
+      {
         "u": "djvplayz",
         "n": "djvplayz",
         "g": 223,
@@ -6988,14 +6996,6 @@
         "l": "Dec 05 2026"
       },
       {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 13,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 16 2026"
-      },
-      {
         "u": "strudel_1337",
         "n": "strudel_1337",
         "g": 6,
@@ -7016,9 +7016,9 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 13,
-        "c": 2,
-        "casts": 2,
+        "g": 294,
+        "c": 3,
+        "casts": 3,
         "l": "Dec 16 2026"
       },
       {
@@ -7034,9 +7034,9 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 13,
-        "c": 2,
-        "casts": 2,
+        "g": 294,
+        "c": 3,
+        "casts": 3,
         "l": "Dec 16 2026"
       },
       {
@@ -9281,6 +9281,13 @@
     ],
     "monthly": [
       {
+        "n": "jdawg250f",
+        "i": "A License",
+        "v": 281,
+        "r": "Epic",
+        "d": "Dec 16 2026"
+      },
+      {
         "n": "djvplayz",
         "i": "iRacer - Jessie Winslow",
         "v": 223,
@@ -9379,13 +9386,6 @@
         "d": "Dec 05 2026"
       },
       {
-        "n": "jdawg250f",
-        "i": "Carp",
-        "v": 12,
-        "r": "Common",
-        "d": "Dec 16 2026"
-      },
-      {
         "n": "strudel_1337",
         "i": "Cody Ware",
         "v": 6,
@@ -9403,9 +9403,9 @@
     "weekly": [
       {
         "n": "jdawg250f",
-        "i": "Carp",
-        "v": 12,
-        "r": "Common",
+        "i": "A License",
+        "v": 281,
+        "r": "Epic",
         "d": "Dec 16 2026"
       },
       {
@@ -9419,9 +9419,9 @@
     "daily": [
       {
         "n": "jdawg250f",
-        "i": "Carp",
-        "v": 12,
-        "r": "Common",
+        "i": "A License",
+        "v": 281,
+        "r": "Epic",
         "d": "Dec 16 2026"
       },
       {
@@ -19764,6 +19764,15 @@
       "w": 5.64
     },
     {
+      "n": "A License",
+      "custom": true,
+      "r": "Legendary",
+      "c": 38,
+      "h": "jdawg250f",
+      "v": 281,
+      "w": 1.13
+    },
+    {
       "n": "Phoenix Raceway",
       "custom": true,
       "r": "Legendary",
@@ -19780,15 +19789,6 @@
       "h": "brookswhynot",
       "v": 280,
       "w": 134.32
-    },
-    {
-      "n": "A License",
-      "custom": true,
-      "r": "Legendary",
-      "c": 37,
-      "h": "pvtcrackpot",
-      "v": 274,
-      "w": 1.1
     },
     {
       "n": "Croissant Shark",
@@ -25021,9 +25021,9 @@
       "r": "Epic",
       "custom": true,
       "desc": "How in the shit are you still causing wrecks?",
-      "c": 37,
-      "rec": "1.10 lb",
-      "v": 274
+      "c": 38,
+      "rec": "1.13 lb",
+      "v": 281
     },
     {
       "n": "Tyler Reddick",
@@ -26262,6 +26262,14 @@
   "recent": [
     {
       "u": "jdawg250f",
+      "i": "A License",
+      "w": 1.13,
+      "v": 281,
+      "r": "Epic",
+      "d": "Dec 16 2026"
+    },
+    {
+      "u": "jdawg250f",
       "i": "Carp",
       "w": 6.59,
       "v": 12,
@@ -26849,14 +26857,6 @@
       "i": "Have a Yoga Breath",
       "w": 0.85,
       "v": 43,
-      "r": "Uncommon",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Sim Racing Gloves",
-      "w": 0.98,
-      "v": 49,
       "r": "Uncommon",
       "d": "Oct 24 2026"
     }
