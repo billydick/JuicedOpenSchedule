@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T03:05:58.206863+00:00",
-    "total_catches": 23969,
+    "generated_at": "2026-12-18T03:36:41.943965+00:00",
+    "total_catches": 23970,
     "unique_catches": 375,
     "total_players": 823,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23969 catches"
+      "sub": "Since launch - 23970 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -540,10 +540,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 11475,
-        "c": 136,
-        "casts": 136,
-        "l": "Dec 16 2026"
+        "g": 11641,
+        "c": 137,
+        "casts": 137,
+        "l": "Dec 17 2026"
       },
       {
         "u": "jowinslow",
@@ -6878,10 +6878,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 468,
-        "c": 7,
-        "casts": 7,
-        "l": "Dec 16 2026"
+        "g": 634,
+        "c": 8,
+        "casts": 8,
+        "l": "Dec 17 2026"
       },
       {
         "u": "jdawg250f",
@@ -7024,13 +7024,22 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 5,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 16 2026"
+        "g": 171,
+        "c": 2,
+        "casts": 2,
+        "l": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 166,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 17 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9306,18 +9315,18 @@
         "d": "Dec 05 2026"
       },
       {
+        "n": "beliron",
+        "i": "Ghost Fish",
+        "v": 166,
+        "r": "Epic",
+        "d": "Dec 17 2026"
+      },
+      {
         "n": "darkhorizon35",
         "i": "Leatherback Turtle",
         "v": 138,
         "r": "Epic",
         "d": "Dec 05 2026"
-      },
-      {
-        "n": "beliron",
-        "i": "Xfinity Camaro",
-        "v": 120,
-        "r": "Rare",
-        "d": "Dec 09 2026"
       },
       {
         "n": "brookswhynot",
@@ -9400,13 +9409,21 @@
       },
       {
         "n": "beliron",
-        "i": "Henrys Shoe",
-        "v": 5,
-        "r": "Junk",
-        "d": "Dec 16 2026"
+        "i": "Ghost Fish",
+        "v": 166,
+        "r": "Epic",
+        "d": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "Ghost Fish",
+        "v": 166,
+        "r": "Epic",
+        "d": "Dec 17 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -20651,7 +20668,7 @@
       "n": "Ghost Fish",
       "custom": false,
       "r": "Epic",
-      "c": 27,
+      "c": 28,
       "h": "stonedkorean813",
       "v": 168,
       "w": 5.59
@@ -25410,7 +25427,7 @@
       "r": "Rare",
       "custom": false,
       "desc": "",
-      "c": 27,
+      "c": 28,
       "rec": "5.59 lb",
       "v": 168
     },
@@ -26236,6 +26253,14 @@
   ],
   "recent": [
     {
+      "u": "beliron",
+      "i": "Ghost Fish",
+      "w": 5.55,
+      "v": 166,
+      "r": "Epic",
+      "d": "Dec 17 2026"
+    },
+    {
       "u": "jdawg250f",
       "i": "Lobster",
       "w": 1.1,
@@ -26825,14 +26850,6 @@
       "w": 2.24,
       "v": 31,
       "r": "Uncommon",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "TR160 Mk4 Racing Simulator",
-      "w": 52.49,
-      "v": 210,
-      "r": "Epic",
       "d": "Oct 24 2026"
     }
   ]
