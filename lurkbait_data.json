@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T04:52:32.163797+00:00",
-    "total_catches": 23971,
+    "generated_at": "2026-12-18T05:01:49.087656+00:00",
+    "total_catches": 23972,
     "unique_catches": 375,
-    "total_players": 823,
+    "total_players": 824,
     "dex_total": 375,
     "caught_total": 375,
     "dex_completion": 100.0,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23971 catches"
+      "sub": "Since launch - 23972 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -5578,6 +5578,14 @@
         "l": "Dec 03 2024"
       },
       {
+        "u": "steele_83",
+        "n": "steele_83",
+        "g": 26,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 17 2026"
+      },
+      {
         "u": "mickaelangelo",
         "n": "mickaelangelo",
         "g": 26,
@@ -6988,6 +6996,14 @@
         "l": "Dec 05 2026"
       },
       {
+        "u": "steele_83",
+        "n": "steele_83",
+        "g": 26,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 17 2026"
+      },
+      {
         "u": "danielcruzpt",
         "n": "danielcruzpt",
         "g": 26,
@@ -7028,6 +7044,14 @@
         "c": 2,
         "casts": 2,
         "l": "Dec 17 2026"
+      },
+      {
+        "u": "steele_83",
+        "n": "steele_83",
+        "g": 26,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 17 2026"
       }
     ],
     "daily": [
@@ -7035,6 +7059,14 @@
         "u": "beliron",
         "n": "beliron",
         "g": 166,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 17 2026"
+      },
+      {
+        "u": "steele_83",
+        "n": "steele_83",
+        "g": 26,
         "c": 1,
         "casts": 1,
         "l": "Dec 17 2026"
@@ -9393,6 +9425,13 @@
         "d": "Dec 05 2026"
       },
       {
+        "n": "steele_83",
+        "i": "Fire Bottle Nozzle",
+        "v": 26,
+        "r": "Common",
+        "d": "Dec 17 2026"
+      },
+      {
         "n": "strudel_1337",
         "i": "Cody Ware",
         "v": 6,
@@ -9421,6 +9460,13 @@
         "v": 166,
         "r": "Epic",
         "d": "Dec 17 2026"
+      },
+      {
+        "n": "steele_83",
+        "i": "Fire Bottle Nozzle",
+        "v": 26,
+        "r": "Common",
+        "d": "Dec 17 2026"
       }
     ],
     "daily": [
@@ -9429,6 +9475,13 @@
         "i": "Ghost Fish",
         "v": 166,
         "r": "Epic",
+        "d": "Dec 17 2026"
+      },
+      {
+        "n": "steele_83",
+        "i": "Fire Bottle Nozzle",
+        "v": 26,
+        "r": "Common",
         "d": "Dec 17 2026"
       },
       {
@@ -9443,7 +9496,7 @@
   "achievements": {
     "stream": {
       "broke_in": {
-        "total": 823,
+        "total": 824,
         "holders": [
           "juicedracing",
           "community_patroll",
@@ -10267,11 +10320,12 @@
           "samracing25",
           "strudel_1337",
           "dannyfutura",
-          "seeka1"
+          "seeka1",
+          "steele_83"
         ],
         "latest": {
-          "u": "seeka1",
-          "d": "Dec 05 2026"
+          "u": "steele_83",
+          "d": "Dec 17 2026"
         }
       },
       "first_cast": {
@@ -10809,7 +10863,7 @@
         }
       },
       "custom_catch": {
-        "total": 673,
+        "total": 674,
         "holders": [
           "flippy00",
           "drybonesmalone",
@@ -11483,11 +11537,12 @@
           "rodrigolmbr",
           "samracing25",
           "strudel_1337",
-          "dannyfutura"
+          "dannyfutura",
+          "steele_83"
         ],
         "latest": {
-          "u": "dannyfutura",
-          "d": "Dec 05 2026"
+          "u": "steele_83",
+          "d": "Dec 17 2026"
         }
       },
       "heavy_hauler": {
@@ -19358,6 +19413,10 @@
       },
       "seeka1": {
         "broke_in": "Dec 05 2026"
+      },
+      "steele_83": {
+        "broke_in": "Dec 17 2026",
+        "custom_catch": "Dec 17 2026"
       }
     },
     "recent_unlocks": [
@@ -22258,7 +22317,7 @@
       "n": "Fire Bottle Nozzle",
       "custom": true,
       "r": "Common",
-      "c": 152,
+      "c": 153,
       "h": "lishogunil",
       "v": 28,
       "w": 2.26
@@ -22888,7 +22947,17 @@
       "period": "2025-01"
     }
   },
-  "new_anglers": [],
+  "new_anglers": [
+    {
+      "u": "steele_83",
+      "g": 26,
+      "c": 1,
+      "best_n": "Fire Bottle Nozzle",
+      "best_r": "Common",
+      "best_v": 26,
+      "d": "Dec 17 2026"
+    }
+  ],
   "dex": [
     {
       "n": "Red Eye Fish",
@@ -24407,7 +24476,7 @@
       "r": "Common",
       "custom": true,
       "desc": "Nozzle for a Fire Bottle",
-      "c": 152,
+      "c": 153,
       "rec": "2.26 lb",
       "v": 28
     },
@@ -26268,6 +26337,14 @@
   ],
   "recent": [
     {
+      "u": "steele_83",
+      "i": "Fire Bottle Nozzle",
+      "w": 2.05,
+      "v": 26,
+      "r": "Common",
+      "d": "Dec 17 2026"
+    },
+    {
       "u": "jdawg250f",
       "i": "Bubba Wallace",
       "w": 25.0,
@@ -26857,14 +26934,6 @@
       "w": 0.17,
       "v": 2,
       "r": "Junk",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "gatoraintplaying",
-      "i": "Thomas Hatcher",
-      "w": 41.26,
-      "v": 62,
-      "r": "Rare",
       "d": "Oct 24 2026"
     }
   ]
