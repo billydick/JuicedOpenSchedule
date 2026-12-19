@@ -258,28 +258,27 @@
   }
   .sponsor-nav-btn:hover{cursor:pointer}
   .sponsor-nav-btn,.mobile-sponsor-btn{position:relative;min-height:40px}
-  .spn-a,.spn-b{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;pointer-events:none}
+  .spn-a,.spn-b,.spn-c{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;pointer-events:none}
   .spn-a{opacity:1}
-  .spn-b{opacity:0}
+  .spn-b,.spn-c{opacity:0}
 
   /* ── SPONSOR MODAL ── */
-  .sponsor-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:2000;align-items:center;justify-content:center}
+  .sponsor-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:9500;align-items:center;justify-content:center}
   .sponsor-overlay.open{display:flex}
   .sponsor-modal{
     background:#111;border:1px solid var(--border);border-radius:10px;
     max-width:540px;width:90%;padding:40px;position:relative;
+    max-height:90vh;overflow-y:auto;
     border-top:3px solid var(--gold);
   }
   .sponsor-modal-close{position:absolute;top:14px;right:18px;background:none;border:none;color:rgba(200,200,200,.5);font-size:24px;cursor:pointer;line-height:1}
   .sponsor-modal-close:hover{color:var(--white)}
-  .sponsor-modal-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:12px}
-  .sponsor-modal-title{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:900;letter-spacing:1px;color:var(--white);text-transform:uppercase;line-height:1;margin-bottom:20px}
-  .sponsor-modal-body{font-family:'Barlow',sans-serif;font-size:16px;line-height:1.7;color:rgba(200,200,200,.75);margin-bottom:24px}
-  .sponsor-modal-perks{list-style:none;margin-bottom:28px;display:flex;flex-direction:column;gap:8px}
-  .sponsor-modal-perks li{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;letter-spacing:1px;color:var(--white);display:flex;align-items:center;gap:10px}
-  .sponsor-modal-perks li::before{content:'★';color:var(--gold);flex-shrink:0}
-  .sponsor-modal-price{font-family:'Barlow Condensed',sans-serif;font-size:48px;font-weight:900;color:var(--gold);letter-spacing:2px;margin-bottom:24px;line-height:1}
-  .sponsor-modal-price span{font-size:18px;color:rgba(200,200,200,.5);font-weight:600;letter-spacing:1px}
+  .sponsor-modal-title{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:900;letter-spacing:1px;color:var(--white);text-transform:uppercase;line-height:1;margin-bottom:20px;padding-right:28px}
+  .support-offer{border-top:1px solid var(--border);padding:14px 0}
+  .support-offer-head{display:flex;justify-content:space-between;gap:12px;font-family:'Barlow Condensed',sans-serif;font-size:21px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--white)}
+  .support-offer-price{color:var(--gold);white-space:nowrap}
+  .support-offer p{font-size:15px;line-height:1.5;color:rgba(200,200,200,.75);margin-top:4px}
+  .support-note{font-size:14px;font-weight:600;color:var(--white);margin:6px 0 18px}
   .sponsor-kofi-btn{
     display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
     background:linear-gradient(135deg,#FF5E5B 0%,#FF3B38 100%);
@@ -667,6 +666,9 @@
       white-space:nowrap;cursor:pointer;margin-left:auto;width:180px;
       animation:sponsor-gold 4.5s cubic-bezier(.4,0,.6,1) infinite;
     }
+    .sponsor-modal{padding:28px 20px}
+    .sponsor-kofi-btn{font-size:19px;padding:16px;letter-spacing:2px}
+    .support-offer-head{font-size:18px}
     .schedule,.standings-wrap{padding:10px 10px 40px}
     .week-chevron,.week-race-count{display:block!important}
     details.week-block[open] .week-chevron{transform:rotate(90deg)}
@@ -1056,7 +1058,7 @@
 <nav class="site-nav">
   <div class="nav-brand">
     <img src="JuicedOpenLogo.png" alt="Juiced Open" class="nav-logo-main">
-    <button class="mobile-sponsor-btn" onclick="openSponsorModal()"><span class="spn-a">&#9733; Race Sponsorship</span><span class="spn-b">&#9733; Purchase Here</span></button>
+    <button class="mobile-sponsor-btn" aria-label="Support Juiced Racing" onclick="openSponsorModal()"><span class="spn-a">&#9733; Support the Stream</span><span class="spn-b">&#9733; $20 Livery Paint</span><span class="spn-c">&#9733; Sponsor a Race</span></button>
     <div class="nav-racetime">
       <span class="rn-time"><span class="rn-dot"></span>Wed and Sat 9:30 PM EST</span>
     </div>
@@ -1077,7 +1079,7 @@
     <a class="nav-tab blackjack-nav-tab" href="#blackjack" onclick="setPage('blackjack')"><span style="display:inline-flex;align-items:center;margin-right:7px;position:relative;width:28px;height:20px;vertical-align:middle"><img src="SVG/king_of_hearts.svg" style="height:20px;width:auto;position:absolute;left:0;top:0;transform:rotate(-12deg);transform-origin:bottom center;box-shadow:1px 1px 4px rgba(0,0,0,.8)"><img src="SVG/ace_of_spades.svg" style="height:20px;width:auto;position:absolute;left:10px;top:0;transform:rotate(8deg);transform-origin:bottom center;box-shadow:1px 1px 4px rgba(0,0,0,.8)"></span>Juiced Blackjack</a>
   </div>
   <div class="nav-right">
-    <button class="sponsor-nav-btn" onclick="openSponsorModal()"><span class="spn-a">&#9733; Race Sponsorship</span><span class="spn-b">&#9733; Purchase Here</span></button>
+    <button class="sponsor-nav-btn" aria-label="Support Juiced Racing" onclick="openSponsorModal()"><span class="spn-a">&#9733; Support the Stream</span><span class="spn-b">&#9733; $20 Livery Paint</span><span class="spn-c">&#9733; Sponsor a Race</span></button>
     <img src="team_logos/JuicedRacingLogo.png" alt="Juiced Racing" class="nav-logo-right">
   </div>
 </nav>
@@ -10088,7 +10090,7 @@
         </div>
         <div class="jr-hero-right">
           <div class="jr-hero-embed-wrap">
-            <iframe src="https://player.twitch.tv/?video=v2957107793&parent=www.juicedracing.com&parent=juicedracing.com&autoplay=false" frameborder="0" allowfullscreen scrolling="no" class="jr-hero-iframe"></iframe>
+            <iframe src="https://player.twitch.tv/?video=v2962756401&parent=www.juicedracing.com&parent=juicedracing.com&autoplay=false" frameborder="0" allowfullscreen scrolling="no" class="jr-hero-iframe"></iframe>
           </div>
         </div>
       </div>
@@ -10228,20 +10230,22 @@
 <div class="sponsor-overlay" id="sponsorModal" onclick="closeSponsorModal(event)">
   <div class="sponsor-modal">
     <button class="sponsor-modal-close" onclick="closeSponsorModal()">&times;</button>
-    <div class="sponsor-modal-eyebrow">Support the Championship</div>
-    <div class="sponsor-modal-title">Race Sponsorship</div>
-    <div class="sponsor-modal-body">
-      Put your name on a race. Sponsors are featured on the race card on this site and the stream overlay, and called out live on the Twitch broadcast all race night.
+    <div class="sponsor-modal-title">Support Juiced Racing</div>
+    <div class="support-offer">
+      <div class="support-offer-head"><span>&#9733; Custom Livery</span><span class="support-offer-price">$20</span></div>
+      <p>I paint your whole car live on stream. Tell me what you want in Twitch chat. Touch-ups after if you need them.</p>
     </div>
-    <ul class="sponsor-modal-perks">
-      <li>Your name on the race card on this site and the stream overlay</li>
-      <li>Constant shoutouts &amp; plugs live on the Twitch broadcast</li>
-      <li>You provide images/marketing materials via Discord &mdash; we can help if you have nothing</li>
-    </ul>
-    <div class="sponsor-modal-price">$25 <span>per race</span></div>
-    <div class="sponsor-modal-body" style="font-size:14px;margin-bottom:20px;">Donate $25 on Ko-fi and include the race you want to sponsor in the message field. We'll take it from there.</div>
+    <div class="support-offer">
+      <div class="support-offer-head"><span>&#9733; Race Sponsorship</span><span class="support-offer-price">$25 per race</span></div>
+      <p>Your name on the race card and stream overlay, plus shoutouts all race night. Put the race in your Ko-fi message and send your logo on Discord.</p>
+    </div>
+    <div class="support-offer">
+      <div class="support-offer-head"><span>&#9733; Just Donate</span><span class="support-offer-price">Any amount</span></div>
+      <p>Keeps the stream running.</p>
+    </div>
+    <div class="support-note">Put your Twitch name in the Ko-fi message.</div>
     <a class="sponsor-kofi-btn" href="https://ko-fi.com/juicedracing" target="_blank" onclick="closeSponsorModal()">
-      Sponsor a Race on Ko-fi &rarr;
+      Continue to Ko-fi &rarr;
     </a>
   </div>
 </div>
@@ -10606,67 +10610,53 @@ function openScheduleRaceResults(el) {
   openRaceResults(raceId, null, seasonId);
 }
 
-// Sponsor button — 3 single-color 4.5s animations, JS advances color + text on each iteration
+// Support button: each color has its own phrase. Advances at animation end, when the button is invisible.
 (function() {
-  var colors = [
-    { anim:'sponsor-gold', fill:'rgba(212,160,23,1)', border:'var(--gold)',  color:'var(--gold)'  },
-    { anim:'sponsor-red',  fill:'rgba(204,0,0,1)',    border:'var(--red)',   color:'var(--red)'   },
-    { anim:'sponsor-blue', fill:'rgba(30,111,186,1)', border:'var(--blue)',  color:'var(--blue)'  },
+  var states = [
+    { anim:'sponsor-gold', fill:'rgba(212,160,23,1)', color:'var(--gold)', span:'.spn-a' },
+    { anim:'sponsor-red',  fill:'rgba(204,0,0,1)',    color:'var(--red)',  span:'.spn-b' },
+    { anim:'sponsor-blue', fill:'rgba(30,111,186,1)', color:'var(--blue)', span:'.spn-c' },
   ];
-  var colorIdx  = 0;
-  var textToggle = 0;
-  var _hovered  = false;
+  var idx = 0;
+  var buttons = [];
 
-  function setSpans(btn, toggle) {
-    var a = btn.querySelector('.spn-a');
-    var b = btn.querySelector('.spn-b');
-    if (a) a.style.opacity = toggle === 0 ? '1' : '0';
-    if (b) b.style.opacity = toggle === 0 ? '0' : '1';
-  }
-
-  function setAnim(btn, idx) {
-    btn.style.animation = colors[idx].anim + ' 4.5s cubic-bezier(.4,0,.6,1) infinite';
+  function paint(btn) {
+    var s = states[idx];
+    btn.style.background = '';
+    btn.style.boxShadow = '';
+    btn.style.opacity = '';
+    btn.style.color = s.color;
+    btn.style.borderColor = s.color;
+    btn.style.animation = s.anim + ' 4.5s cubic-bezier(.4,0,.6,1) infinite';
+    states.forEach(function(st, i) {
+      var el = btn.querySelector(st.span);
+      if (el) el.style.opacity = i === idx ? '1' : '0';
+    });
   }
 
   function attach(btn) {
-    if (!btn) return;
-
     btn.addEventListener('animationiteration', function() {
-      if (_hovered) return;
-      // Advance to next color — this fires at frame 100% which is fully invisible
-      colorIdx = (colorIdx + 1) % 3;
-      textToggle = 1 - textToggle;
-      btn.style.borderColor = colors[colorIdx].border;
-      btn.style.color = colors[colorIdx].color;
-      btn.style.animation = colors[colorIdx].anim + ' 4.5s cubic-bezier(.4,0,.6,1) infinite';
-      setSpans(btn, textToggle);
+      idx = (idx + 1) % states.length;
+      buttons.forEach(paint);   // both buttons, so they still match after a resize
     });
-
-    btn.addEventListener('mouseenter', function() {
-      _hovered = true;
+    // Mouse only: a tap would otherwise leave the button stuck in its hover state
+    btn.addEventListener('pointerenter', function(e) {
+      if (e.pointerType !== 'mouse') return;
       btn.style.animation = 'none';
-      btn.style.background = colors[colorIdx].fill;
+      btn.style.background = states[idx].fill;
+      btn.style.borderColor = states[idx].fill;
       btn.style.color = '#000';
-      btn.style.borderColor = colors[colorIdx].fill;
       btn.style.boxShadow = 'none';
       btn.style.opacity = '1';
     });
-
-    btn.addEventListener('mouseleave', function() {
-      _hovered = false;
-      btn.style.background = '';
-      btn.style.boxShadow = '';
-      btn.style.opacity = '';
-      btn.style.color = colors[colorIdx].color;
-      btn.style.borderColor = colors[colorIdx].border;
-      setAnim(btn, colorIdx);
-      setSpans(btn, textToggle);
+    btn.addEventListener('pointerleave', function(e) {
+      if (e.pointerType === 'mouse') paint(btn);
     });
   }
 
   function init() {
-    attach(document.querySelector('.sponsor-nav-btn'));
-    attach(document.querySelector('.mobile-sponsor-btn'));
+    buttons = Array.prototype.slice.call(document.querySelectorAll('.sponsor-nav-btn,.mobile-sponsor-btn'));
+    buttons.forEach(attach);
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); }
   else { init(); }
