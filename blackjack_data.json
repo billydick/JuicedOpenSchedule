@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:49:49Z",
+  "generated_at": "2026-12-19T23:40:57Z",
   "meta": {
     "total_hands": 531,
     "total_players": 35,
@@ -16,7 +16,7 @@
   },
   "competition_meta": {
     "daily": {
-      "label": "Dec 18 2026",
+      "label": "Dec 19 2026",
       "sub": "Today's Competition"
     },
     "weekly": {
@@ -52,7 +52,7 @@
         "u": "codycoyoteracing",
         "chips": 114602,
         "net": 56251,
-        "hands": 1,
+        "hands": 0,
         "ach": 1
       },
       {
@@ -64,7 +64,7 @@
       },
       {
         "u": "aquadays",
-        "chips": 103301,
+        "chips": 103351,
         "net": 54901,
         "hands": 0,
         "ach": 1
@@ -155,7 +155,7 @@
       },
       {
         "u": "thesaucypanda2",
-        "chips": 19448,
+        "chips": 19498,
         "net": -27500,
         "hands": 0,
         "ach": 0
@@ -204,7 +204,7 @@
       },
       {
         "u": "gatoraintplaying",
-        "chips": 10210,
+        "chips": 10260,
         "net": -40490,
         "hands": 0,
         "ach": 0
@@ -266,63 +266,69 @@
         "ach": 0
       },
       {
-        "u": "cattabolic",
-        "chips": 0,
-        "net": 1009,
-        "hands": 0,
-        "ach": 0
-      },
-      {
         "u": "azsuperbeast",
         "chips": 0,
         "net": -15938,
         "hands": 0,
         "ach": 0
+      },
+      {
+        "u": "cattabolic",
+        "chips": 0,
+        "net": 1009,
+        "hands": 0,
+        "ach": 0
       }
     ],
-    "daily": [
-      {
-        "u": "codycoyoteracing",
-        "chips": 114602,
-        "net": -1000,
-        "hands": 1,
-        "ach": 1
-      }
-    ]
+    "daily": []
   },
-  "daily_highlights": {
-    "biggest_loss": {
-      "u": "codycoyoteracing",
-      "cards": [
-        "5♥",
-        "10♦"
-      ],
-      "total": 15,
-      "bet": 1000,
-      "net": -1000,
-      "result": "lose"
-    },
-    "biggest_bet": {
-      "u": "codycoyoteracing",
-      "cards": [
-        "5♥",
-        "10♦"
-      ],
-      "total": 15,
-      "bet": 1000,
-      "net": -1000,
-      "result": "lose"
-    },
-    "most_hands": {
-      "u": "codycoyoteracing",
-      "n": 1
-    },
-    "worst_streak": {
-      "u": "codycoyoteracing",
-      "n": 1
-    }
-  },
+  "daily_highlights": {},
   "daily_history": [
+    {
+      "label": "Dec 18",
+      "date": "2026-12-18",
+      "leaderboard": [
+        {
+          "u": "codycoyoteracing",
+          "chips": 114602,
+          "net": -1000,
+          "hands": 1,
+          "ach": 1
+        }
+      ],
+      "highlights": {
+        "biggest_loss": {
+          "u": "codycoyoteracing",
+          "cards": [
+            "5♥",
+            "10♦"
+          ],
+          "total": 15,
+          "bet": 1000,
+          "net": -1000,
+          "result": "lose"
+        },
+        "biggest_bet": {
+          "u": "codycoyoteracing",
+          "cards": [
+            "5♥",
+            "10♦"
+          ],
+          "total": 15,
+          "bet": 1000,
+          "net": -1000,
+          "result": "lose"
+        },
+        "most_hands": {
+          "u": "codycoyoteracing",
+          "n": 1
+        },
+        "worst_streak": {
+          "u": "codycoyoteracing",
+          "n": 1
+        }
+      }
+    },
     {
       "label": "Dec 16",
       "date": "2026-12-16",
@@ -947,7 +953,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": -25000,
           "hands": 1,
           "ach": 0
@@ -1327,7 +1333,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": 9805,
           "hands": 1,
           "ach": 0
@@ -1764,7 +1770,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": -10395,
           "hands": 1,
           "ach": 0
@@ -4171,7 +4177,7 @@
         },
         {
           "u": "thesaucypanda2",
-          "chips": 19448,
+          "chips": 19498,
           "net": 9000,
           "hands": 1,
           "ach": 0
@@ -4883,7 +4889,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": 0,
           "hands": 1,
           "ach": 0
@@ -4976,7 +4982,7 @@
         },
         {
           "u": "thesaucypanda2",
-          "chips": 19448,
+          "chips": 19498,
           "net": -6500,
           "hands": 2,
           "ach": 0
@@ -5425,7 +5431,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": -5900,
           "hands": 2,
           "ach": 0
@@ -5604,7 +5610,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": 1750,
           "hands": 1,
           "ach": 0
@@ -5840,7 +5846,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": -36600,
           "hands": 1,
           "ach": 0
@@ -6610,7 +6616,7 @@
         },
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": -10250,
           "hands": 3,
           "ach": 0
@@ -6737,7 +6743,7 @@
         },
         {
           "u": "thesaucypanda2",
-          "chips": 19448,
+          "chips": 19498,
           "net": -10000,
           "hands": 1,
           "ach": 0
@@ -7468,7 +7474,7 @@
       "leaderboard": [
         {
           "u": "aquadays",
-          "chips": 103301,
+          "chips": 103351,
           "net": 54901,
           "hands": 2,
           "ach": 1
@@ -7692,7 +7698,7 @@
       "leaderboard": [
         {
           "u": "gatoraintplaying",
-          "chips": 10210,
+          "chips": 10260,
           "net": 36100,
           "hands": 3,
           "ach": 0
@@ -7720,7 +7726,7 @@
         },
         {
           "u": "thesaucypanda2",
-          "chips": 19448,
+          "chips": 19498,
           "net": -20000,
           "hands": 1,
           "ach": 0
