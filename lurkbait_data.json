@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T05:37:59.222414+00:00",
+    "generated_at": "2026-12-19T23:40:44.640270+00:00",
     "total_catches": 23973,
     "unique_catches": 375,
     "total_players": 824,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 18 2026",
+      "label": "Dec 19 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7054,18 +7054,22 @@
         "l": "Dec 17 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 1,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 18 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 18",
+      "date": "2026-12-18",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 1,
+          "c": 1,
+          "l": "Dec 18 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 17",
       "date": "2026-12-17",
@@ -7152,19 +7156,6 @@
           "g": 2,
           "c": 1,
           "l": "Dec 12 2026"
-        }
-      ]
-    },
-    {
-      "label": "Dec 11",
-      "date": "2026-12-11",
-      "leaderboard": [
-        {
-          "n": "juicedracing",
-          "u": "juicedracing",
-          "g": 79,
-          "c": 1,
-          "l": "Dec 11 2026"
         }
       ]
     }
@@ -9475,15 +9466,7 @@
         "d": "Dec 17 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Derek Kraus",
-        "v": 1,
-        "r": "Junk",
-        "d": "Dec 18 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
