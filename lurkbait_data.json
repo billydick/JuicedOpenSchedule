@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T05:01:49.087656+00:00",
+    "generated_at": "2026-12-19T03:46:22.837703+00:00",
     "total_catches": 23972,
     "unique_catches": 375,
     "total_players": 824,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 17 2026",
+      "label": "Dec 18 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7054,34 +7054,36 @@
         "l": "Dec 17 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 166,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 17 2026"
-      },
-      {
-        "u": "steele_83",
-        "n": "steele_83",
-        "g": 26,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 17 2026"
-      },
-      {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 25,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 17 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 17",
+      "date": "2026-12-17",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 166,
+          "c": 1,
+          "l": "Dec 17 2026"
+        },
+        {
+          "n": "steele_83",
+          "u": "steele_83",
+          "g": 26,
+          "c": 1,
+          "l": "Dec 17 2026"
+        },
+        {
+          "n": "jdawg250f",
+          "u": "jdawg250f",
+          "g": 25,
+          "c": 1,
+          "l": "Dec 17 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 16",
       "date": "2026-12-16",
@@ -7156,11 +7158,6 @@
           "l": "Dec 11 2026"
         }
       ]
-    },
-    {
-      "label": "Dec 10",
-      "date": "2026-12-10",
-      "leaderboard": []
     }
   ],
   "weekly_history": [
@@ -9469,29 +9466,7 @@
         "d": "Dec 17 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Ghost Fish",
-        "v": 166,
-        "r": "Epic",
-        "d": "Dec 17 2026"
-      },
-      {
-        "n": "steele_83",
-        "i": "Fire Bottle Nozzle",
-        "v": 26,
-        "r": "Common",
-        "d": "Dec 17 2026"
-      },
-      {
-        "n": "jdawg250f",
-        "i": "Bubba Wallace",
-        "v": 25,
-        "r": "Common",
-        "d": "Dec 17 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
