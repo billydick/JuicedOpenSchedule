@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T03:46:22.837703+00:00",
-    "total_catches": 23972,
+    "generated_at": "2026-12-19T05:37:59.222414+00:00",
+    "total_catches": 23973,
     "unique_catches": 375,
     "total_players": 824,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23972 catches"
+      "sub": "Since launch - 23973 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -540,10 +540,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 11641,
-        "c": 137,
-        "casts": 137,
-        "l": "Dec 17 2026"
+        "g": 11642,
+        "c": 138,
+        "casts": 138,
+        "l": "Dec 18 2026"
       },
       {
         "u": "jowinslow",
@@ -6886,10 +6886,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 634,
-        "c": 8,
-        "casts": 8,
-        "l": "Dec 17 2026"
+        "g": 635,
+        "c": 9,
+        "casts": 9,
+        "l": "Dec 18 2026"
       },
       {
         "u": "jdawg250f",
@@ -7040,10 +7040,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 171,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 17 2026"
+        "g": 172,
+        "c": 3,
+        "casts": 3,
+        "l": "Dec 18 2026"
       },
       {
         "u": "steele_83",
@@ -7054,7 +7054,16 @@
         "l": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 1,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 18 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9466,7 +9475,15 @@
         "d": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "Derek Kraus",
+        "v": 1,
+        "r": "Junk",
+        "d": "Dec 18 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -22616,7 +22633,7 @@
       "n": "Derek Kraus",
       "custom": true,
       "r": "Common",
-      "c": 165,
+      "c": 166,
       "h": "riflehog",
       "v": 1,
       "w": 1.13
@@ -23983,7 +24000,7 @@
       "r": "Junk",
       "custom": true,
       "desc": "Out here logging laps like it’s community service",
-      "c": 165,
+      "c": 166,
       "rec": "1.13 lb",
       "v": 1
     },
@@ -26312,6 +26329,14 @@
   ],
   "recent": [
     {
+      "u": "beliron",
+      "i": "Derek Kraus",
+      "w": 0.83,
+      "v": 1,
+      "r": "Junk",
+      "d": "Dec 18 2026"
+    },
+    {
       "u": "steele_83",
       "i": "Fire Bottle Nozzle",
       "w": 2.05,
@@ -26900,14 +26925,6 @@
       "i": "Caution!",
       "w": 1.02,
       "v": 10,
-      "r": "Junk",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Thong",
-      "w": 0.17,
-      "v": 2,
       "r": "Junk",
       "d": "Oct 24 2026"
     }
