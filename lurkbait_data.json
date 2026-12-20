@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T23:40:44.640270+00:00",
-    "total_catches": 23973,
+    "generated_at": "2026-12-20T01:32:27.819873+00:00",
+    "total_catches": 23974,
     "unique_catches": 375,
     "total_players": 824,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23973 catches"
+      "sub": "Since launch - 23974 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -540,10 +540,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 11642,
-        "c": 138,
-        "casts": 138,
-        "l": "Dec 18 2026"
+        "g": 11803,
+        "c": 139,
+        "casts": 139,
+        "l": "Dec 19 2026"
       },
       {
         "u": "jowinslow",
@@ -6886,10 +6886,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 635,
-        "c": 9,
-        "casts": 9,
-        "l": "Dec 18 2026"
+        "g": 796,
+        "c": 10,
+        "casts": 10,
+        "l": "Dec 19 2026"
       },
       {
         "u": "jdawg250f",
@@ -7040,10 +7040,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 172,
-        "c": 3,
-        "casts": 3,
-        "l": "Dec 18 2026"
+        "g": 333,
+        "c": 4,
+        "casts": 4,
+        "l": "Dec 19 2026"
       },
       {
         "u": "steele_83",
@@ -7054,7 +7054,16 @@
         "l": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 161,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 19 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9466,7 +9475,15 @@
         "d": "Dec 17 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "iRacer - Simon Lindmark",
+        "v": 161,
+        "r": "Rare",
+        "d": "Dec 19 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -20375,7 +20392,7 @@
       "n": "iRacer - Simon Lindmark",
       "custom": true,
       "r": "Epic",
-      "c": 20,
+      "c": 21,
       "h": "tackolish",
       "v": 207,
       "w": 134.22
@@ -25828,7 +25845,7 @@
       "r": "Rare",
       "custom": true,
       "desc": "BDC Winner S1R3 -COTA ",
-      "c": 20,
+      "c": 21,
       "rec": "134.22 lb",
       "v": 207
     },
@@ -26311,6 +26328,14 @@
     }
   ],
   "recent": [
+    {
+      "u": "beliron",
+      "i": "iRacer - Simon Lindmark",
+      "w": 104.41,
+      "v": 161,
+      "r": "Rare",
+      "d": "Dec 19 2026"
+    },
     {
       "u": "beliron",
       "i": "Derek Kraus",
@@ -26901,14 +26926,6 @@
       "w": 0.82,
       "v": 82,
       "r": "Rare",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Caution!",
-      "w": 1.02,
-      "v": 10,
-      "r": "Junk",
       "d": "Oct 24 2026"
     }
   ]
