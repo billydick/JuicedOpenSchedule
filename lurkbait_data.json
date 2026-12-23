@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T02:00:07.066369+00:00",
-    "total_catches": 23975,
+    "generated_at": "2026-12-23T02:22:39.574434+00:00",
+    "total_catches": 23976,
     "unique_catches": 375,
     "total_players": 824,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23975 catches"
+      "sub": "Since launch - 23976 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -540,10 +540,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 11823,
-        "c": 140,
-        "casts": 140,
-        "l": "Dec 19 2026"
+        "g": 11977,
+        "c": 141,
+        "casts": 141,
+        "l": "Dec 22 2026"
       },
       {
         "u": "jowinslow",
@@ -6886,10 +6886,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 816,
-        "c": 11,
-        "casts": 11,
-        "l": "Dec 19 2026"
+        "g": 970,
+        "c": 12,
+        "casts": 12,
+        "l": "Dec 22 2026"
       },
       {
         "u": "jdawg250f",
@@ -7028,8 +7028,26 @@
         "l": "Dec 05 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "weekly": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 154,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 22 2026"
+      }
+    ],
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 154,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 22 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9376,8 +9394,24 @@
         "d": "Dec 05 2026"
       }
     ],
-    "weekly": [],
-    "daily": []
+    "weekly": [
+      {
+        "n": "beliron",
+        "i": "Leatherback Turtle",
+        "v": 154,
+        "r": "Epic",
+        "d": "Dec 22 2026"
+      }
+    ],
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "Leatherback Turtle",
+        "v": 154,
+        "r": "Epic",
+        "d": "Dec 22 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -20673,7 +20707,7 @@
       "n": "Leatherback Turtle",
       "custom": false,
       "r": "Epic",
-      "c": 20,
+      "c": 21,
       "h": "karnalsanders",
       "v": 155,
       "w": 443.29
@@ -23110,7 +23144,7 @@
       "r": "Rare",
       "custom": false,
       "desc": "",
-      "c": 20,
+      "c": 21,
       "rec": "443.29 lb",
       "v": 155
     },
@@ -26214,6 +26248,14 @@
   "recent": [
     {
       "u": "beliron",
+      "i": "Leatherback Turtle",
+      "w": 438.99,
+      "v": 154,
+      "r": "Epic",
+      "d": "Dec 22 2026"
+    },
+    {
+      "u": "beliron",
       "i": "Mackerel",
       "w": 1.97,
       "v": 20,
@@ -26801,14 +26843,6 @@
       "i": "Braxton Brannon",
       "w": 48.69,
       "v": 73,
-      "r": "Rare",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Marlin",
-      "w": 272.38,
-      "v": 91,
       "r": "Rare",
       "d": "Oct 24 2026"
     }
