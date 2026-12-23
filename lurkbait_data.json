@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T05:27:26.047998+00:00",
+    "generated_at": "2026-12-23T02:00:07.066369+00:00",
     "total_catches": 23975,
     "unique_catches": 375,
     "total_players": 824,
@@ -279,11 +279,11 @@
       "sub": "Monthly Competition"
     },
     "weekly": {
-      "label": "Week of Dec 14",
+      "label": "Week of Dec 21",
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 19 2026",
+      "label": "Dec 22 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7028,44 +7028,33 @@
         "l": "Dec 05 2026"
       }
     ],
-    "weekly": [
-      {
-        "u": "jdawg250f",
-        "n": "jdawg250f",
-        "g": 479,
-        "c": 7,
-        "casts": 7,
-        "l": "Dec 17 2026"
-      },
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 353,
-        "c": 5,
-        "casts": 5,
-        "l": "Dec 19 2026"
-      },
-      {
-        "u": "steele_83",
-        "n": "steele_83",
-        "g": 26,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 17 2026"
-      }
-    ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 181,
-        "c": 2,
-        "casts": 2,
-        "l": "Dec 19 2026"
-      }
-    ]
+    "weekly": [],
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 21",
+      "date": "2026-12-21",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 20",
+      "date": "2026-12-20",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 19",
+      "date": "2026-12-19",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 181,
+          "c": 2,
+          "l": "Dec 19 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 18",
       "date": "2026-12-18",
@@ -7130,46 +7119,36 @@
       "label": "Dec 15",
       "date": "2026-12-15",
       "leaderboard": []
-    },
-    {
-      "label": "Dec 14",
-      "date": "2026-12-14",
-      "leaderboard": []
-    },
-    {
-      "label": "Dec 13",
-      "date": "2026-12-13",
-      "leaderboard": []
-    },
-    {
-      "label": "Dec 12",
-      "date": "2026-12-12",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 96,
-          "c": 1,
-          "l": "Dec 12 2026"
-        },
-        {
-          "n": "juicedracing",
-          "u": "juicedracing",
-          "g": 28,
-          "c": 1,
-          "l": "Dec 12 2026"
-        },
-        {
-          "n": "johnnyog54",
-          "u": "johnnyog54",
-          "g": 2,
-          "c": 1,
-          "l": "Dec 12 2026"
-        }
-      ]
     }
   ],
   "weekly_history": [
+    {
+      "label": "Week of Dec 14",
+      "date": "2026-12-14",
+      "leaderboard": [
+        {
+          "n": "jdawg250f",
+          "u": "jdawg250f",
+          "g": 479,
+          "c": 7,
+          "l": "Dec 17 2026"
+        },
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 353,
+          "c": 5,
+          "l": "Dec 19 2026"
+        },
+        {
+          "n": "steele_83",
+          "u": "steele_83",
+          "g": 26,
+          "c": 1,
+          "l": "Dec 17 2026"
+        }
+      ]
+    },
     {
       "label": "Week of Dec 07",
       "date": "2026-12-07",
@@ -7439,61 +7418,6 @@
           "g": 2,
           "c": 1,
           "l": "Nov 01 2026"
-        }
-      ]
-    },
-    {
-      "label": "Week of Oct 19",
-      "date": "2026-10-19",
-      "leaderboard": [
-        {
-          "n": "brookswhynot",
-          "u": "brookswhynot",
-          "g": 1184,
-          "c": 19,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "gatoraintplaying",
-          "u": "gatoraintplaying",
-          "g": 486,
-          "c": 2,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "sparkymotors",
-          "u": "sparkymotors",
-          "g": 220,
-          "c": 1,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "flippy00",
-          "u": "flippy00",
-          "g": 146,
-          "c": 2,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "larcen22",
-          "u": "larcen22",
-          "g": 55,
-          "c": 1,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "pvtcrackpot",
-          "u": "pvtcrackpot",
-          "g": 27,
-          "c": 1,
-          "l": "Oct 24 2026"
-        },
-        {
-          "n": "juicedracing",
-          "u": "juicedracing",
-          "g": 10,
-          "c": 1,
-          "l": "Oct 24 2026"
         }
       ]
     }
@@ -9452,38 +9376,8 @@
         "d": "Dec 05 2026"
       }
     ],
-    "weekly": [
-      {
-        "n": "jdawg250f",
-        "i": "A License",
-        "v": 281,
-        "r": "Epic",
-        "d": "Dec 16 2026"
-      },
-      {
-        "n": "beliron",
-        "i": "Ghost Fish",
-        "v": 166,
-        "r": "Epic",
-        "d": "Dec 17 2026"
-      },
-      {
-        "n": "steele_83",
-        "i": "Fire Bottle Nozzle",
-        "v": 26,
-        "r": "Common",
-        "d": "Dec 17 2026"
-      }
-    ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "iRacer - Simon Lindmark",
-        "v": 161,
-        "r": "Rare",
-        "d": "Dec 19 2026"
-      }
-    ]
+    "weekly": [],
+    "daily": []
   },
   "achievements": {
     "stream": {
@@ -22939,17 +22833,7 @@
       "period": "2025-01"
     }
   },
-  "new_anglers": [
-    {
-      "u": "steele_83",
-      "g": 26,
-      "c": 1,
-      "best_n": "Fire Bottle Nozzle",
-      "best_r": "Common",
-      "best_v": 26,
-      "d": "Dec 17 2026"
-    }
-  ],
+  "new_anglers": [],
   "dex": [
     {
       "n": "Red Eye Fish",
