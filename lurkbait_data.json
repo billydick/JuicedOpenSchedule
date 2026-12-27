@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T02:22:39.574434+00:00",
+    "generated_at": "2026-12-27T23:34:59.931544+00:00",
     "total_catches": 23976,
     "unique_catches": 375,
     "total_players": 824,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 22 2026",
+      "label": "Dec 27 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7038,18 +7038,42 @@
         "l": "Dec 22 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 154,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 22 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 26",
+      "date": "2026-12-26",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 25",
+      "date": "2026-12-25",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 24",
+      "date": "2026-12-24",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 23",
+      "date": "2026-12-23",
+      "leaderboard": []
+    },
+    {
+      "label": "Dec 22",
+      "date": "2026-12-22",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 154,
+          "c": 1,
+          "l": "Dec 22 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 21",
       "date": "2026-12-21",
@@ -7058,84 +7082,6 @@
     {
       "label": "Dec 20",
       "date": "2026-12-20",
-      "leaderboard": []
-    },
-    {
-      "label": "Dec 19",
-      "date": "2026-12-19",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 181,
-          "c": 2,
-          "l": "Dec 19 2026"
-        }
-      ]
-    },
-    {
-      "label": "Dec 18",
-      "date": "2026-12-18",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 1,
-          "c": 1,
-          "l": "Dec 18 2026"
-        }
-      ]
-    },
-    {
-      "label": "Dec 17",
-      "date": "2026-12-17",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 166,
-          "c": 1,
-          "l": "Dec 17 2026"
-        },
-        {
-          "n": "steele_83",
-          "u": "steele_83",
-          "g": 26,
-          "c": 1,
-          "l": "Dec 17 2026"
-        },
-        {
-          "n": "jdawg250f",
-          "u": "jdawg250f",
-          "g": 25,
-          "c": 1,
-          "l": "Dec 17 2026"
-        }
-      ]
-    },
-    {
-      "label": "Dec 16",
-      "date": "2026-12-16",
-      "leaderboard": [
-        {
-          "n": "jdawg250f",
-          "u": "jdawg250f",
-          "g": 454,
-          "c": 6,
-          "l": "Dec 16 2026"
-        },
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 5,
-          "c": 1,
-          "l": "Dec 16 2026"
-        }
-      ]
-    },
-    {
-      "label": "Dec 15",
-      "date": "2026-12-15",
       "leaderboard": []
     }
   ],
@@ -9403,15 +9349,7 @@
         "d": "Dec 22 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Leatherback Turtle",
-        "v": 154,
-        "r": "Epic",
-        "d": "Dec 22 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
