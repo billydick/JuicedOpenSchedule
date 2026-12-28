@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T23:34:59.931544+00:00",
+    "generated_at": "2026-12-28T22:45:15.313270+00:00",
     "total_catches": 23976,
     "unique_catches": 375,
     "total_players": 824,
@@ -279,11 +279,11 @@
       "sub": "Monthly Competition"
     },
     "weekly": {
-      "label": "Week of Dec 21",
+      "label": "Week of Dec 28",
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 27 2026",
+      "label": "Dec 28 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7028,19 +7028,15 @@
         "l": "Dec 05 2026"
       }
     ],
-    "weekly": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 154,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 22 2026"
-      }
-    ],
+    "weekly": [],
     "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 27",
+      "date": "2026-12-27",
+      "leaderboard": []
+    },
     {
       "label": "Dec 26",
       "date": "2026-12-26",
@@ -7078,14 +7074,22 @@
       "label": "Dec 21",
       "date": "2026-12-21",
       "leaderboard": []
-    },
-    {
-      "label": "Dec 20",
-      "date": "2026-12-20",
-      "leaderboard": []
     }
   ],
   "weekly_history": [
+    {
+      "label": "Week of Dec 21",
+      "date": "2026-12-21",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 154,
+          "c": 1,
+          "l": "Dec 22 2026"
+        }
+      ]
+    },
     {
       "label": "Week of Dec 14",
       "date": "2026-12-14",
@@ -7362,26 +7366,6 @@
           "g": 9,
           "c": 1,
           "l": "Nov 04 2026"
-        }
-      ]
-    },
-    {
-      "label": "Week of Oct 26",
-      "date": "2026-10-26",
-      "leaderboard": [
-        {
-          "n": "muskrat21",
-          "u": "muskrat21",
-          "g": 53,
-          "c": 1,
-          "l": "Nov 01 2026"
-        },
-        {
-          "n": "gatoraintplaying",
-          "u": "gatoraintplaying",
-          "g": 2,
-          "c": 1,
-          "l": "Nov 01 2026"
         }
       ]
     }
@@ -9340,15 +9324,7 @@
         "d": "Dec 05 2026"
       }
     ],
-    "weekly": [
-      {
-        "n": "beliron",
-        "i": "Leatherback Turtle",
-        "v": 154,
-        "r": "Epic",
-        "d": "Dec 22 2026"
-      }
-    ],
+    "weekly": [],
     "daily": []
   },
   "achievements": {
