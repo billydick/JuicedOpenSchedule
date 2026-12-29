@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T23:29:29Z",
+  "generated_at": "2026-12-29T01:28:28Z",
   "meta": {
-    "total_hands": 535,
+    "total_hands": 536,
     "total_players": 35,
     "biggest_bet": {
       "user": "juicedracing",
@@ -43,7 +43,7 @@
       },
       {
         "u": "motionless",
-        "chips": 121900,
+        "chips": 121950,
         "net": 5500,
         "hands": 0,
         "ach": 1
@@ -91,13 +91,6 @@
         "ach": 0
       },
       {
-        "u": "juicedracing",
-        "chips": 60480,
-        "net": -1033137,
-        "hands": 2,
-        "ach": 7
-      },
-      {
         "u": "nellafella",
         "chips": 48200,
         "net": 0,
@@ -106,7 +99,7 @@
       },
       {
         "u": "ikatipoi",
-        "chips": 43650,
+        "chips": 43700,
         "net": -341737,
         "hands": 0,
         "ach": 0
@@ -141,7 +134,7 @@
       },
       {
         "u": "pvtcrackpot",
-        "chips": 25500,
+        "chips": 25550,
         "net": -257400,
         "hands": 0,
         "ach": 0
@@ -266,6 +259,13 @@
         "ach": 0
       },
       {
+        "u": "juicedracing",
+        "chips": 530,
+        "net": -1093137,
+        "hands": 3,
+        "ach": 9
+      },
+      {
         "u": "azsuperbeast",
         "chips": 0,
         "net": -15938,
@@ -283,10 +283,10 @@
     "daily": [
       {
         "u": "juicedracing",
-        "chips": 60480,
-        "net": 45680,
-        "hands": 2,
-        "ach": 7
+        "chips": 530,
+        "net": -14320,
+        "hands": 3,
+        "ach": 9
       }
     ]
   },
@@ -302,24 +302,41 @@
       "net": 31680,
       "result": "win"
     },
+    "biggest_loss": {
+      "u": "juicedracing",
+      "cards": [
+        "6♣",
+        "7♦",
+        "4♣"
+      ],
+      "total": 17,
+      "bet": 60000,
+      "net": -60000,
+      "result": "lose"
+    },
     "biggest_bet": {
       "u": "juicedracing",
       "cards": [
-        "10♣",
-        "10♦"
+        "6♣",
+        "7♦",
+        "4♣"
       ],
-      "total": 20,
-      "bet": 28800,
-      "net": 31680,
-      "result": "win"
+      "total": 17,
+      "bet": 60000,
+      "net": -60000,
+      "result": "lose"
     },
     "most_hands": {
       "u": "juicedracing",
-      "n": 2
+      "n": 3
     },
     "best_streak": {
       "u": "juicedracing",
       "n": 2
+    },
+    "worst_streak": {
+      "u": "juicedracing",
+      "n": 1
     },
     "best_poker": {
       "u": "juicedracing",
@@ -349,10 +366,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -30150,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -400,10 +417,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 15000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -504,10 +521,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -28500,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -588,10 +605,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -10400,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -731,7 +748,7 @@
       "leaderboard": [
         {
           "u": "ikatipoi",
-          "chips": 43650,
+          "chips": 43700,
           "net": -5000,
           "hands": 1,
           "ach": 0
@@ -798,10 +815,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -387650,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -885,10 +902,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 232530,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "brookswhynot",
@@ -976,10 +993,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 77460,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "rhetti_",
@@ -1059,10 +1076,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 36180,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -1115,10 +1132,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 16280,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "gatoraintplaying",
@@ -1210,10 +1227,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -10000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -1308,7 +1325,7 @@
       "leaderboard": [
         {
           "u": "pvtcrackpot",
-          "chips": 25500,
+          "chips": 25550,
           "net": -20150,
           "hands": 1,
           "ach": 0
@@ -1374,10 +1391,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -20145,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -1434,10 +1451,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -11655,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -1516,10 +1533,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15100,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "grumpymitch1",
@@ -1614,10 +1631,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -12750,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -1705,10 +1722,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -18906,
           "hands": 4,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -1828,10 +1845,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -13554,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "brookswhynot",
@@ -1842,7 +1859,7 @@
         },
         {
           "u": "pvtcrackpot",
-          "chips": 25500,
+          "chips": 25550,
           "net": -720129,
           "hands": 2,
           "ach": 0
@@ -1946,10 +1963,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -10800,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2046,10 +2063,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -23640,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2238,10 +2255,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "grumpymitch1",
@@ -2336,10 +2353,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -18000,
           "hands": 5,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2435,10 +2452,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15035,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -2546,10 +2563,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -50065,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2699,10 +2716,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2856,10 +2873,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 26350,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -2912,10 +2929,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -750,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3065,10 +3082,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15265,
           "hands": 6,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -3170,10 +3187,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -200000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3247,10 +3264,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 117515,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "watchmespazout",
@@ -3365,10 +3382,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -98950,
           "hands": 6,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3446,10 +3463,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 0,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3477,10 +3494,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 22500,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3537,10 +3554,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -30105,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -3597,10 +3614,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 15000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3660,10 +3677,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -12045,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3742,10 +3759,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -27280,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3800,10 +3817,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -22170,
           "hands": 4,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3891,10 +3908,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 19600,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -3954,10 +3971,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -34450,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4031,10 +4048,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 0,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4069,10 +4086,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 16500,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -4174,10 +4191,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -21600,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4260,10 +4277,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -16450,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4339,7 +4356,7 @@
       "leaderboard": [
         {
           "u": "pvtcrackpot",
-          "chips": 25500,
+          "chips": 25550,
           "net": 380904,
           "hands": 1,
           "ach": 0
@@ -4353,10 +4370,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -20700,
           "hands": 5,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -4469,10 +4486,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -18050,
           "hands": 5,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4635,10 +4652,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4797,14 +4814,14 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15500,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "pvtcrackpot",
-          "chips": 25500,
+          "chips": 25550,
           "net": -100000,
           "hands": 1,
           "ach": 0
@@ -4893,10 +4910,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -10000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -4952,10 +4969,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -30250,
           "hands": 6,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -5065,10 +5082,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -5165,10 +5182,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15150,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -5256,14 +5273,14 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "ikatipoi",
-          "chips": 43650,
+          "chips": 43700,
           "net": -128952,
           "hands": 3,
           "ach": 0
@@ -5314,10 +5331,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15050,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "grumpymitch1",
@@ -5460,10 +5477,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -18150,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -5509,10 +5526,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -5607,10 +5624,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -455420,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -5680,10 +5697,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 405160,
           "hands": 4,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -5765,10 +5782,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 19980,
           "hands": 4,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "darkhorizon35",
@@ -5911,10 +5928,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -16485,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -6008,10 +6025,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "gatoraintplaying",
@@ -6112,10 +6129,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -110000,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -6186,10 +6203,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -180000,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -6287,10 +6304,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 210265,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -6386,10 +6403,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 45000,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -6407,7 +6424,7 @@
         },
         {
           "u": "ikatipoi",
-          "chips": 43650,
+          "chips": 43700,
           "net": -100000,
           "hands": 1,
           "ach": 0
@@ -6496,14 +6513,14 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -21200,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "ikatipoi",
-          "chips": 43650,
+          "chips": 43700,
           "net": -82785,
           "hands": 5,
           "ach": 0
@@ -6605,10 +6622,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -10000,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -6679,10 +6696,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -747130,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -6757,14 +6774,14 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 470990,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "pvtcrackpot",
-          "chips": 25500,
+          "chips": 25550,
           "net": 201975,
           "hands": 1,
           "ach": 0
@@ -6891,10 +6908,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 194430,
           "hands": 3,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "larcen22",
@@ -7013,10 +7030,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 51260,
           "hands": 2,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "brookswhynot",
@@ -7094,7 +7111,7 @@
         },
         {
           "u": "motionless",
-          "chips": 121900,
+          "chips": 121950,
           "net": 5000,
           "hands": 1,
           "ach": 1
@@ -7234,10 +7251,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -15000,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "corndawg3",
@@ -7311,10 +7328,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -21600,
           "hands": 6,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -7424,14 +7441,14 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -19000,
           "hands": 12,
-          "ach": 7
+          "ach": 9
         },
         {
           "u": "ikatipoi",
-          "chips": 43650,
+          "chips": 43700,
           "net": -25000,
           "hands": 1,
           "ach": 0
@@ -7535,17 +7552,17 @@
         },
         {
           "u": "motionless",
-          "chips": 121900,
+          "chips": 121950,
           "net": 500,
           "hands": 2,
           "ach": 1
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": 0,
           "hands": 1,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -7685,10 +7702,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -30699,
           "hands": 11,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -7777,10 +7794,10 @@
       "leaderboard": [
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -18,
           "hands": 4,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -7909,10 +7926,10 @@
         },
         {
           "u": "juicedracing",
-          "chips": 60480,
+          "chips": 530,
           "net": -41000,
           "hands": 6,
-          "ach": 7
+          "ach": 9
         }
       ],
       "highlights": {
@@ -8178,11 +8195,13 @@
         }
       },
       "high_roller_50k": {
-        "total": 0,
-        "holders": [],
+        "total": 1,
+        "holders": [
+          "juicedracing"
+        ],
         "latest": {
-          "u": "flippy00",
-          "d": "2026-10-24"
+          "u": "juicedracing",
+          "d": "2026-12-28"
         }
       },
       "high_roller_100k": {
@@ -8262,11 +8281,13 @@
         }
       },
       "escalator": {
-        "total": 0,
-        "holders": [],
+        "total": 1,
+        "holders": [
+          "juicedracing"
+        ],
         "latest": {
-          "u": "flippy00",
-          "d": "2026-10-24"
+          "u": "juicedracing",
+          "d": "2026-12-28"
         }
       },
       "chip_tipper": {
@@ -8864,10 +8885,22 @@
         "poker_pair_any": "2026-04-26",
         "clean_poker_win": "2026-04-27",
         "roller_coaster_session": "2026-04-25",
-        "big_swing_session_50k": "2026-04-25"
+        "big_swing_session_50k": "2026-04-25",
+        "high_roller_50k": "2026-04-25",
+        "escalator": "2026-04-25"
       }
     },
     "recent_unlocks": [
+      {
+        "id": "high_roller_50k",
+        "u": "juicedracing",
+        "d": "2026-12-28"
+      },
+      {
+        "id": "escalator",
+        "u": "juicedracing",
+        "d": "2026-12-28"
+      },
       {
         "id": "exact_change_win",
         "u": "juicedracing",
@@ -8955,16 +8988,6 @@
       },
       {
         "id": "exact_change_win",
-        "u": "brookswhynot",
-        "d": "2026-11-11"
-      },
-      {
-        "id": "big_nerve_win",
-        "u": "brookswhynot",
-        "d": "2026-11-11"
-      },
-      {
-        "id": "poker_pair_any",
         "u": "brookswhynot",
         "d": "2026-11-11"
       }
@@ -9687,6 +9710,37 @@
     }
   ],
   "recent_hands": [
+    {
+      "ts": 1798507708.740784,
+      "date": "2026-12-28",
+      "player": "juicedracing",
+      "bet": 60000,
+      "balance_before": 60480,
+      "result": "lose",
+      "net_delta": -60000,
+      "player_cards": [
+        "6♣",
+        "7♦",
+        "4♣"
+      ],
+      "player_total": 17,
+      "hit_count": 1,
+      "dealer_cards": [
+        "8♦",
+        "J♥"
+      ],
+      "dealer_total": 18,
+      "dealer_bust": false,
+      "table_size": 1,
+      "poker_rank": null,
+      "poker_pct": null,
+      "poker_relief": 0,
+      "poker_bonus": 0,
+      "achievements_earned": [
+        "high_roller_50k",
+        "escalator"
+      ]
+    },
     {
       "ts": 1798500568.8817227,
       "date": "2026-12-28",
@@ -11225,34 +11279,6 @@
         "poker_pair_any",
         "poker_salvation"
       ]
-    },
-    {
-      "ts": 1788057740.4056787,
-      "date": "2026-08-29",
-      "player": "juicedracing",
-      "bet": 3050,
-      "balance_before": 3050,
-      "result": "lose",
-      "net_delta": -3050,
-      "player_cards": [
-        "6♠",
-        "Q♣"
-      ],
-      "player_total": 16,
-      "hit_count": 0,
-      "dealer_cards": [
-        "8♦",
-        "3♠",
-        "7♦"
-      ],
-      "dealer_total": 18,
-      "dealer_bust": false,
-      "table_size": 1,
-      "poker_rank": null,
-      "poker_pct": null,
-      "poker_relief": 0,
-      "poker_bonus": 0,
-      "achievements_earned": []
     }
   ]
 }
