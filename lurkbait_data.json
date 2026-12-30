@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T21:01:59.979491+00:00",
-    "total_catches": 23978,
+    "generated_at": "2026-12-30T21:05:08.456531+00:00",
+    "total_catches": 23979,
     "unique_catches": 375,
     "total_players": 824,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23978 catches"
+      "sub": "Since launch - 23979 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -364,10 +364,10 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 37084,
-        "c": 525,
-        "casts": 525,
-        "l": "Dec 17 2026"
+        "g": 37248,
+        "c": 526,
+        "casts": 526,
+        "l": "Dec 30 2026"
       },
       {
         "u": "karnalsanders",
@@ -6894,10 +6894,10 @@
       {
         "u": "jdawg250f",
         "n": "jdawg250f",
-        "g": 479,
-        "c": 7,
-        "casts": 7,
-        "l": "Dec 17 2026"
+        "g": 643,
+        "c": 8,
+        "casts": 8,
+        "l": "Dec 30 2026"
       },
       {
         "u": "johnnyog54",
@@ -7036,9 +7036,25 @@
         "c": 2,
         "casts": 2,
         "l": "Dec 30 2026"
+      },
+      {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 164,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 30 2026"
       }
     ],
     "daily": [
+      {
+        "u": "jdawg250f",
+        "n": "jdawg250f",
+        "g": 164,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 30 2026"
+      },
       {
         "u": "beliron",
         "n": "beliron",
@@ -9349,12 +9365,26 @@
         "v": 164,
         "r": "Rare",
         "d": "Dec 30 2026"
+      },
+      {
+        "n": "jdawg250f",
+        "i": "Chris Buescher",
+        "v": 164,
+        "r": "Rare",
+        "d": "Dec 30 2026"
       }
     ],
     "daily": [
       {
         "n": "beliron",
         "i": "Chase Elliott",
+        "v": 164,
+        "r": "Rare",
+        "d": "Dec 30 2026"
+      },
+      {
+        "n": "jdawg250f",
+        "i": "Chris Buescher",
         "v": 164,
         "r": "Rare",
         "d": "Dec 30 2026"
@@ -20475,7 +20505,7 @@
       "n": "Chris Buescher",
       "custom": true,
       "r": "Epic",
-      "c": 47,
+      "c": 48,
       "h": "ricofyi",
       "v": 169,
       "w": 33.77
@@ -24622,7 +24652,7 @@
       "r": "Rare",
       "custom": true,
       "desc": "Punted Shane van Gisbergen to win at Watkins Glen in 2024",
-      "c": 47,
+      "c": 48,
       "rec": "33.77 lb",
       "v": 169
     },
@@ -26195,6 +26225,14 @@
   ],
   "recent": [
     {
+      "u": "jdawg250f",
+      "i": "Chris Buescher",
+      "w": 32.76,
+      "v": 164,
+      "r": "Rare",
+      "d": "Dec 30 2026"
+    },
+    {
       "u": "beliron",
       "i": "Chase Elliott",
       "w": 27.29,
@@ -26784,14 +26822,6 @@
       "w": 0.23,
       "v": 11,
       "r": "Junk",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Billy Dick Cup Regulations",
-      "w": 1.02,
-      "v": 26,
-      "r": "Common",
       "d": "Oct 24 2026"
     }
   ]
