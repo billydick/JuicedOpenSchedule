@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T20:11:51.408656+00:00",
-    "total_catches": 23977,
+    "generated_at": "2026-12-30T21:01:59.979491+00:00",
+    "total_catches": 23978,
     "unique_catches": 375,
     "total_players": 824,
     "dex_total": 375,
@@ -272,7 +272,7 @@
   "competition_meta": {
     "alltime": {
       "label": "All Time",
-      "sub": "Since launch - 23977 catches"
+      "sub": "Since launch - 23978 catches"
     },
     "monthly": {
       "label": "December 2026",
@@ -530,20 +530,20 @@
         "l": "Jun 02 2025"
       },
       {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 12142,
+        "c": 143,
+        "casts": 143,
+        "l": "Dec 30 2026"
+      },
+      {
         "u": "maden3w",
         "n": "maden3w",
         "g": 12100,
         "c": 202,
         "casts": 202,
         "l": "Jun 03 2026"
-      },
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 11978,
-        "c": 142,
-        "casts": 142,
-        "l": "Dec 29 2026"
       },
       {
         "u": "jowinslow",
@@ -6886,10 +6886,10 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 971,
-        "c": 13,
-        "casts": 13,
-        "l": "Dec 29 2026"
+        "g": 1135,
+        "c": 14,
+        "casts": 14,
+        "l": "Dec 30 2026"
       },
       {
         "u": "jdawg250f",
@@ -7032,13 +7032,22 @@
       {
         "u": "beliron",
         "n": "beliron",
-        "g": 1,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 29 2026"
+        "g": 165,
+        "c": 2,
+        "casts": 2,
+        "l": "Dec 30 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "u": "beliron",
+        "n": "beliron",
+        "g": 164,
+        "c": 1,
+        "casts": 1,
+        "l": "Dec 30 2026"
+      }
+    ]
   },
   "daily_history": [
     {
@@ -9336,13 +9345,21 @@
     "weekly": [
       {
         "n": "beliron",
-        "i": "Soda Can",
-        "v": 1,
-        "r": "Junk",
-        "d": "Dec 29 2026"
+        "i": "Chase Elliott",
+        "v": 164,
+        "r": "Rare",
+        "d": "Dec 30 2026"
       }
     ],
-    "daily": []
+    "daily": [
+      {
+        "n": "beliron",
+        "i": "Chase Elliott",
+        "v": 164,
+        "r": "Rare",
+        "d": "Dec 30 2026"
+      }
+    ]
   },
   "achievements": {
     "stream": {
@@ -20467,7 +20484,7 @@
       "n": "Chase Elliott",
       "custom": true,
       "r": "Epic",
-      "c": 56,
+      "c": 57,
       "h": "gogglezpizano",
       "v": 169,
       "w": 28.17
@@ -23957,7 +23974,7 @@
       "r": "Rare",
       "custom": true,
       "desc": "",
-      "c": 56,
+      "c": 57,
       "rec": "28.17 lb",
       "v": 169
     },
@@ -26179,6 +26196,14 @@
   "recent": [
     {
       "u": "beliron",
+      "i": "Chase Elliott",
+      "w": 27.29,
+      "v": 164,
+      "r": "Rare",
+      "d": "Dec 30 2026"
+    },
+    {
+      "u": "beliron",
       "i": "Soda Can",
       "w": 0.11,
       "v": 1,
@@ -26767,14 +26792,6 @@
       "w": 1.02,
       "v": 26,
       "r": "Common",
-      "d": "Oct 24 2026"
-    },
-    {
-      "u": "brookswhynot",
-      "i": "Circuit Of The Americas",
-      "w": 203.27,
-      "v": 254,
-      "r": "Epic",
       "d": "Oct 24 2026"
     }
   ]
