@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T00:43:36.986711+00:00",
+    "generated_at": "2026-12-30T20:11:51.408656+00:00",
     "total_catches": 23977,
     "unique_catches": 375,
     "total_players": 824,
@@ -283,7 +283,7 @@
       "sub": "Weekly Competition"
     },
     "daily": {
-      "label": "Dec 29 2026",
+      "label": "Dec 30 2026",
       "sub": "Today's Competition"
     }
   },
@@ -7038,18 +7038,22 @@
         "l": "Dec 29 2026"
       }
     ],
-    "daily": [
-      {
-        "u": "beliron",
-        "n": "beliron",
-        "g": 1,
-        "c": 1,
-        "casts": 1,
-        "l": "Dec 29 2026"
-      }
-    ]
+    "daily": []
   },
   "daily_history": [
+    {
+      "label": "Dec 29",
+      "date": "2026-12-29",
+      "leaderboard": [
+        {
+          "n": "beliron",
+          "u": "beliron",
+          "g": 1,
+          "c": 1,
+          "l": "Dec 29 2026"
+        }
+      ]
+    },
     {
       "label": "Dec 28",
       "date": "2026-12-28",
@@ -7079,19 +7083,6 @@
       "label": "Dec 23",
       "date": "2026-12-23",
       "leaderboard": []
-    },
-    {
-      "label": "Dec 22",
-      "date": "2026-12-22",
-      "leaderboard": [
-        {
-          "n": "beliron",
-          "u": "beliron",
-          "g": 154,
-          "c": 1,
-          "l": "Dec 22 2026"
-        }
-      ]
     }
   ],
   "weekly_history": [
@@ -9351,15 +9342,7 @@
         "d": "Dec 29 2026"
       }
     ],
-    "daily": [
-      {
-        "n": "beliron",
-        "i": "Soda Can",
-        "v": 1,
-        "r": "Junk",
-        "d": "Dec 29 2026"
-      }
-    ]
+    "daily": []
   },
   "achievements": {
     "stream": {
